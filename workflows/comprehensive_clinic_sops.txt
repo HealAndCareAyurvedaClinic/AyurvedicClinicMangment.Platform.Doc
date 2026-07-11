@@ -1,0 +1,1777 @@
+
+═══════════════════════════════════════════════════════════════════════════════
+                    STANDARD OPERATING PROCEDURES (SOPs)
+                     AYURVEDIC CLINIC MANAGEMENT SYSTEM
+═══════════════════════════════════════════════════════════════════════════════
+
+TABLE OF CONTENTS
+1. RECEPTIONIST SOPs
+2. DOCTOR SOPs
+3. PHARMACIST SOPs
+4. ADMIN SOPs
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 1: RECEPTIONIST STANDARD OPERATING PROCEDURES
+═══════════════════════════════════════════════════════════════════════════════
+
+SOP-REC-001: MORNING SETUP AND SYSTEM LOGIN
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Prepare reception area and system for daily operations
+TIME: 15-20 minutes (8:00 AM - 8:20 AM)
+RESPONSIBLE: Receptionist Lead
+
+STEPS:
+1. System Access
+   □ Arrive 15 minutes before clinic opening
+   □ Boot up reception computer/workstation
+   □ Verify internet connectivity (stable connection required)
+   □ Launch clinic management application
+   □ Enter credentials (username/password)
+   □ Verify login successful - dashboard displays
+
+2. Equipment Check
+   □ Test printer functionality
+   □ Verify printer paper stock (minimum 50 pages)
+   □ Check patient ID badge printer
+   □ Test card payment terminal
+   □ Verify UPI/digital payment gateway connectivity
+   □ Check appointment notice board visibility
+
+3. Daily Schedule Review
+   □ Login to appointment system
+   □ View today's scheduled appointments
+   □ Count total scheduled patients (expected: 20-30)
+   □ Identify back-to-back appointments (flag for prioritization)
+   □ Check for VIP/special patients
+   □ Review walk-in slots available
+
+4. Doctor Availability Verification
+   □ Confirm doctor arrival (8:30 AM target)
+   □ Check for any doctor cancellations/absences
+   □ Note any schedule changes for the day
+   □ Prepare doctor's daily schedule printout
+
+5. File Preparation
+   □ Pull medical files for all scheduled patients
+   □ Verify files have previous records (for returning patients)
+   □ Arrange files in appointment order
+   □ Place on reception desk in accessible location
+   □ Check for any missing information in files
+
+6. Reception Area Setup
+   □ Clean and organize reception desk
+   □ Arrange seating in waiting area
+   □ Place clinic brochures and health information on display
+   □ Set temperature control for comfort (72-75°F)
+   □ Ensure bathroom access is available
+   □ Display daily waiting time estimate board
+
+7. Document Stock Check
+   □ Verify consent forms are available (minimum 50 copies)
+   □ Check prescription pads in stock
+   □ Ensure receipt paper for printer
+   □ Verify health questionnaire forms available
+
+QUALITY CHECKS:
+✓ System responding normally
+✓ All equipment functional
+✓ Appointment schedule loaded correctly
+✓ Reception area clean and welcoming
+✓ Patient files organized and accessible
+
+COMMON ISSUES & RESOLUTION:
+- System slow: Restart computer, clear cache
+- Printer offline: Check connectivity, restart printer
+- Missing appointments: Verify sync with main system
+- Doctor absence: Call immediately, notify scheduled patients
+
+───────────────────────────────────────────────────────────────────────────────
+
+SOP-REC-002: NEW PATIENT REGISTRATION & INTAKE
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Efficiently register new patients and collect essential information
+TIME: 10-15 minutes per patient
+RESPONSIBLE: Receptionist
+
+PREREQUISITES:
+- Patient ID generation system ready
+- Registration forms printed
+- Medical history questionnaire available
+- Consent forms prepared
+
+STEP 1: INITIAL GREETING
+□ Greet patient warmly within 2 minutes of arrival
+□ Smile and make eye contact
+□ "Welcome to our clinic. Are you a new patient or returning?"
+□ If new: "Let me help you complete our registration"
+□ Offer seating in registration area
+
+STEP 2: DEMOGRAPHIC INFORMATION COLLECTION
+Collect in this order:
+
+A. BASIC INFORMATION
+   □ Full Name (First, Middle, Last)
+   □ Date of Birth (calculate age automatically)
+   □ Gender (Male/Female/Other)
+   □ Marital Status (Single/Married/Divorced/Widowed)
+
+B. CONTACT INFORMATION
+   □ Primary Phone Number (verify correct)
+   □ Alternative Phone Number
+   □ Email Address (preferred format)
+   □ WhatsApp Number (same as primary usually)
+
+C. ADDRESS INFORMATION
+   □ Current Residential Address (complete)
+   □ City/Town
+   □ State/Province
+   □ PIN/Postal Code
+   □ Country
+   □ Years at current address
+
+D. OCCUPATION & SOCIOECONOMIC
+   □ Occupation/Profession
+   □ Employer Name (if applicable)
+   □ Work Phone Number
+
+E. EMERGENCY CONTACT
+   □ Primary Emergency Contact Name
+   □ Relationship
+   □ Phone Number
+   □ Address (if different from patient)
+
+STEP 3: INSURANCE/PAYMENT INFORMATION
+□ "Do you have health insurance?"
+   If YES:
+   □ Insurance Provider Name
+   □ Policy Number
+   □ Group Number (if applicable)
+   □ Coverage Details
+   □ Policy Document verification (copy required)
+
+   If NO:
+   □ "We accept Cash, Card (Visa/Mastercard), and UPI payments"
+   □ Note: Self-paying patient
+
+STEP 4: MEDICAL QUESTIONNAIRE
+□ Provide comprehensive health questionnaire
+□ Assist if patient cannot read/write
+□ Review for completeness
+□ Highlight any critical health conditions
+
+KEY QUESTIONS:
+- Any known allergies? (especially to medicines)
+- Current medications? (list all)
+- Any chronic diseases?
+- Surgeries/hospitalizations?
+- Family history of diseases?
+- Recent illness/symptoms?
+
+STEP 5: CONSENT & PRIVACY FORMS
+□ Provide clinic consent form
+□ Read aloud key sections:
+  • Treatment consent
+  • Confidentiality agreement
+  • Data privacy statement
+  • Payment responsibility
+  • Cancellation policy
+□ Answer any questions
+□ Obtain patient signature
+□ Explain privacy practices
+
+STEP 6: PATIENT ID GENERATION & RECORD CREATION
+□ Enter data into system
+□ System auto-generates Patient ID (format: PAT-YYYY-XXXX)
+□ Verify ID display on screen
+□ Print patient ID card
+□ Create medical record file
+□ Assign patient folder number
+□ Store in secure location
+
+STEP 7: VERIFICATION & CONFIRMATION
+□ Read back key information for verification
+□ Correct any errors immediately
+□ Explain appointment scheduling process
+□ Provide clinic information brochure
+□ Answer patient questions
+□ Confirm contact information
+□ Explain check-in process for next visit
+
+DOCUMENTATION CHECKLIST:
+✓ All demographic fields completed
+✓ Contact information verified
+✓ Insurance details recorded (if applicable)
+✓ Health questionnaire signed
+✓ Consent forms signed
+✓ Patient ID generated and printed
+✓ Medical file created
+✓ Emergency contact confirmed
+
+COMMON ISSUES:
+- Patient doesn't have ID proof: Note and proceed, flag for verification
+- Insurance details unclear: Take photo of policy, follow up later
+- Patient reluctant to share info: Explain necessity for care quality
+- Language barrier: Use translation app or call interpreter
+
+───────────────────────────────────────────────────────────────────────────────
+
+SOP-REC-003: RETURNING PATIENT CHECK-IN
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Quickly process returning patients and verify information
+TIME: 2-5 minutes per patient
+RESPONSIBLE: Receptionist
+
+STEP 1: PATIENT ARRIVAL RECOGNITION
+□ Greet patient by name if recognized
+□ "Welcome back! How are you doing today?"
+□ Offer seating if necessary
+□ Note arrival time (for wait-time tracking)
+
+STEP 2: PATIENT IDENTIFICATION
+Use one of three methods:
+
+METHOD A - Patient ID Card
+□ "May I see your patient ID card?"
+□ Scan or manually enter Patient ID
+□ System loads patient record
+□ Verify name and date of birth match
+
+METHOD B - Phone Number Search
+□ "What's the phone number we have on file?"
+□ Enter phone number in system
+□ System shows matching patient(s)
+□ Select correct patient
+□ Verify name and address
+
+METHOD C - Name Search
+□ "Can you spell your name for me?"
+□ Enter name in system
+□ If multiple matches, ask DOB for clarification
+□ Select correct patient
+
+STEP 3: INFORMATION VERIFICATION
+□ "Let me verify your information is current"
+□ Display key details on screen:
+  • Name
+  • Date of Birth
+  • Contact Phone
+  • Address
+  • Emergency Contact
+□ Ask: "Is all this information still correct?"
+
+STEP 4: UPDATE INFORMATION IF NEEDED
+If patient reports changes:
+□ "When did this change happen?"
+□ Update address/phone/contact info
+□ Verify new information is correct
+□ Note update time and date in system
+□ Confirm update saved
+
+STEP 5: APPOINTMENT STATUS CHECK
+□ Search patient's appointment for today
+□ Verify appointment time
+□ Check if appointment is confirmed
+□ "Your appointment is at [TIME] with Dr. [NAME]"
+
+STEP 6: CHECK-IN CONFIRMATION
+□ Mark patient as "Checked In" in system
+□ Print appointment confirmation
+□ "You're all checked in. Your wait time is approximately [X] minutes"
+□ Direct to waiting area
+
+COMMON ISSUES & RESOLUTION:
+- Patient not found: Double-check phone/name, may need new registration
+- Contact info outdated: Update before doctor sees patient
+- Wrong doctor scheduled: Clarify with patient, check system for correct doctor
+- No appointment scheduled: Verify walk-in appointment or schedule now
+
+───────────────────────────────────────────────────────────────────────────────
+
+SOP-REC-004: APPOINTMENT SCHEDULING
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Schedule appointments efficiently and minimize wait times
+TIME: 5-10 minutes per appointment
+RESPONSIBLE: Receptionist
+
+APPOINTMENT TIME SLOTS:
+Morning Session: 9:00 AM - 1:00 PM (15-minute slots)
+Afternoon Session: 3:00 PM - 7:00 PM (15-minute slots)
+Duration per appointment: 20-30 minutes (allows 5-10 min buffer)
+
+STEP 1: ASSESSMENT OF NEED
+□ Patient requests appointment
+□ Ask: "Is this your first visit or follow-up?"
+□ Ask: "What is this appointment for?" (Chief complaint)
+□ Determine appointment type:
+  • New consultation: 30 minutes
+  • Follow-up consultation: 20 minutes
+  • Procedure/Treatment: 45 minutes - 1 hour
+
+STEP 2: TIME SLOT SELECTION
+□ Open appointment scheduler in system
+□ Show patient available time slots
+□ "What works best for you - morning or afternoon?"
+□ Display 3-5 available options
+□ Patient selects preferred slot
+□ Confirm day, date, time, and doctor name
+
+STEP 3: CONFIRM APPOINTMENT DETAILS
+□ Doctor Name: Dr. [____]
+□ Appointment Date: [____]
+□ Appointment Time: [____]
+□ Appointment Type: [____]
+□ Estimated Duration: [____]
+□ Ask: "What is your chief complaint?" (note for doctor)
+□ Enter chief complaint in appointment notes
+
+STEP 4: APPOINTMENT CONFIRMATION
+□ Click "Confirm Appointment" in system
+□ System generates appointment ID
+□ "Your appointment is confirmed"
+□ Provide confirmation details:
+  • Appointment ID
+  • Date and Time
+  • Doctor Name
+  • Clinic Address
+  • Clinic Contact
+
+STEP 5: PATIENT NOTIFICATION
+Send confirmation via:
+□ SMS: "Appointment confirmed: [Date] [Time] with Dr. [Name]. Clinic: [Phone]"
+□ WhatsApp: (if opted-in) Same message
+□ Print: Appointment card with all details
+
+STEP 6: APPOINTMENT REMINDER PROTOCOL
+1 Day Before Appointment:
+□ System auto-sends reminder SMS
+□ Reminder text: "Appointment reminder: Tomorrow at [TIME] with Dr. [NAME]. Reply CONFIRM or call [NUMBER]"
+□ Monitor no-shows (patients who don't confirm)
+
+Day of Appointment:
+□ Morning reminder SMS sent 2 hours before
+□ Reminder text: "Your appointment with Dr. [NAME] is at [TIME]. We're looking forward to seeing you!"
+
+STEP 7: RESCHEDULE/CANCELLATION
+If patient requests to change appointment:
+□ "When would you prefer to reschedule?"
+□ Check availability
+□ "I can schedule you for [DATE] [TIME] instead. Does that work?"
+□ Confirm cancellation of original appointment
+□ Generate new appointment confirmation
+□ Send cancellation + new confirmation SMS
+
+APPOINTMENT MANAGEMENT NOTES:
+- Block emergency slots (2-3 per day for urgent cases)
+- Reserve last slot of day for walk-ins
+- Monitor appointment utilization rate (target: >90%)
+- Flag recurring cancellations (potential no-show risk)
+
+NO-SHOW PROTOCOL:
+If patient doesn't arrive within 15 minutes of appointment:
+□ Call patient: "Hi [NAME], we have you down for an appointment today at [TIME]. Are you coming?"
+□ If no response after 2 calls → Mark as "No-Show"
+□ Follow up: Send SMS "We missed you. Please reschedule if needed."
+
+───────────────────────────────────────────────────────────────────────────────
+
+SOP-REC-005: PRE-CONSULTATION PATIENT ASSESSMENT
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Prepare patient for doctor consultation with preliminary information
+TIME: 5-10 minutes
+RESPONSIBLE: Receptionist or Nursing Assistant
+
+STEP 1: PATIENT PREPARATION
+□ Call patient name from waiting area
+□ "Dr. [NAME] is ready to see you now"
+□ Guide to pre-consultation/vital signs area
+□ Ensure patient is comfortable
+□ Offer water
+
+STEP 2: CHIEF COMPLAINT DOCUMENTATION
+□ Ask: "What brings you in today? What are your main concerns?"
+□ Listen carefully - write down exact patient words
+□ If multiple complaints: "What is bothering you the most?"
+□ Note onset: "When did this start?"
+□ Severity: "On a scale of 1-10, how severe is it?"
+□ Enter into system in pre-consultation notes
+
+STEP 3: VITAL SIGNS RECORDING
+If receptionist authorized (varies by clinic):
+
+A. BLOOD PRESSURE
+   □ Use calibrated BP monitor
+   □ Seat patient comfortably
+   □ Arm at heart level
+   □ Record systolic/diastolic (e.g., 120/80)
+   □ Note if elevated (>140/90)
+
+B. TEMPERATURE
+   □ Use digital thermometer
+   □ Record in Celsius
+   □ Note if elevated (>98.6°F or 37°C)
+
+C. WEIGHT & HEIGHT
+   □ Weigh patient on calibrated scale (same time daily for consistency)
+   □ Measure height (bare feet, if possible)
+   □ Calculate BMI: Weight(kg) / Height(m)²
+   □ Record in patient file
+
+D. PULSE RATE
+   □ Count pulse for 60 seconds
+   □ Record beats per minute (normal: 60-100 bpm)
+   □ Note if irregular pattern
+
+E. RESPIRATORY RATE
+   □ Count breaths per minute (normal: 12-20)
+   □ Note any labored breathing
+
+STEP 4: INSURANCE/PAYMENT VERIFICATION
+□ Ask: "Do you have insurance with us?"
+□ If YES:
+   □ Verify coverage is active (check dates)
+   □ Note copay amount (if applicable)
+   □ Inform patient: "Your copay today is ₹[X]"
+
+□ If NO:
+   □ "Consultation fee is ₹[X]"
+   □ "We accept cash, card, and UPI"
+
+STEP 5: ADVANCE PAYMENT COLLECTION
+□ "May I collect the consultation fee in advance?"
+□ Process payment:
+   □ CASH: Count, provide receipt
+   □ CARD: Swipe, verify amount, obtain signature
+   □ UPI: Display QR code, wait for payment confirmation
+   □ INSURANCE: Note for later billing
+□ Record payment in system
+□ Provide receipt to patient
+
+STEP 6: PRE-CONSULTATION FORM COMPLETION
+Complete brief pre-consultation checklist:
+□ Current symptoms: [describe]
+□ Severity (1-10): [__]
+□ Duration: [____]
+□ Associated symptoms: [____]
+□ Recent medical events: [____]
+□ Questions for doctor: [____]
+
+STEP 7: DOCTOR NOTIFICATION
+□ Review pre-consultation data with doctor
+□ Highlight any urgent concerns
+□ Brief doctor on patient background (new vs. returning)
+□ Provide chief complaint summary
+□ Hand over pre-consultation form
+□ Confirm doctor ready for patient
+
+STEP 8: PATIENT HANDOFF TO DOCTOR
+□ "Dr. [NAME] is ready to see you now"
+□ Walk patient to consultation room
+□ Provide pre-consultation form to doctor
+□ Ensure patient is comfortable
+□ Close door for privacy
+
+───────────────────────────────────────────────────────────────────────────────
+
+SOP-REC-006: BILLING & PAYMENT PROCESSING
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Accurately bill patients and process payments
+TIME: 5-10 minutes per patient
+RESPONSIBLE: Receptionist/Billing Staff
+
+STEP 1: POST-CONSULTATION PATIENT RECEIPT
+When patient exits doctor's room:
+□ Intercept patient at reception desk
+□ "Let's process your billing"
+□ Collect prescription from doctor (if provided)
+□ Collect any treatment recommendations
+
+STEP 2: GENERATE MEDICAL BILL
+In billing system, enter:
+□ Patient Name & ID
+□ Date of Service
+□ Doctor Name
+□ Appointment Type (new/follow-up)
+
+STEP 3: CALCULATE BILL COMPONENTS
+A. CONSULTATION FEE
+   □ New consultation: ₹500-1000
+   □ Follow-up consultation: ₹300-500
+   □ Special consultations/procedures: Variable
+   □ Enter amount in system
+
+B. MEDICINES PRESCRIBED
+   □ Receive prescription from doctor
+   □ Forward to pharmacy (see SOP-PHARM-001)
+   □ Pharmacy calculates medicine cost
+   □ Receive medicine bill amount
+   □ Enter in system as "Medicine Charges"
+
+C. TREATMENT/PANCHKARMA CHARGES
+   □ If panchkarma treatment ordered:
+   □ Special treatments: ₹500-5000+
+   □ Enter charge amount in system
+
+D. LAB TEST CHARGES
+   □ If lab tests ordered:
+   □ Verify lab and test types
+   □ Enter lab charges (₹200-2000 depending on tests)
+
+E. TOTAL BILL CALCULATION
+   System auto-calculates:
+   Total = Consultation + Medicines + Treatments + Lab
+
+   GST Application (if applicable):
+   GST Amount = Total × 5% (for healthcare services)
+   GRAND TOTAL = Total + GST
+
+STEP 4: DISPLAY ITEMIZED BILL
+Present to patient:
+   ┌─────────────────────────────────┐
+   │ ITEMIZED BILL                    │
+   ├─────────────────────────────────┤
+   │ Consultation Fee        ₹500     │
+   │ Medicines               ₹1200    │
+   │ Panchkarma Treatment    ₹0       │
+   │ Lab Tests               ₹0       │
+   ├─────────────────────────────────┤
+   │ Subtotal                ₹1700    │
+   │ GST (5%)                ₹85      │
+   ├─────────────────────────────────┤
+   │ TOTAL AMOUNT            ₹1785    │
+   └─────────────────────────────────┘
+
+STEP 5: ADVANCE PAYMENT ADJUSTMENT
+□ If advance already collected: ₹[X]
+□ Calculate remaining balance
+□ Display: "Advance received: ₹[X], Balance due: ₹[X]"
+
+STEP 6: PAYMENT METHOD SELECTION
+Ask patient: "How would you like to pay?"
+
+OPTION A - CASH PAYMENT
+□ Patient provides cash
+□ Count cash carefully
+□ Verify amount matches bill
+□ Record receipt number
+□ Provide change if applicable
+□ Record transaction in system
+□ Place cash in secure drawer
+
+OPTION B - CARD PAYMENT (Debit/Credit)
+□ "May I have your card please?"
+□ Swipe card in POS terminal
+□ Enter amount exactly as shown on bill
+□ Wait for transaction authorization
+□ Verify "Approved" message
+□ Obtain signature from patient
+□ Return card to patient
+□ Record transaction reference number
+
+OPTION C - UPI PAYMENT
+□ "We accept Google Pay, PhonePe, Paytm"
+□ Display UPI QR code on screen
+□ "Please scan this QR code"
+□ Wait for payment confirmation (usually 5-10 seconds)
+□ Verify amount received in clinic account
+□ Record transaction ID
+□ Send SMS receipt to patient
+
+OPTION D - INSURANCE CLAIM
+If patient has insurance:
+□ Collect insurance card copy
+□ Note policy number and dates
+□ Inform patient: "We'll file your insurance claim"
+□ Calculate copay (if applicable)
+□ Collect copay amount
+□ Record claim details in system
+
+STEP 7: GENERATE RECEIPT
+System automatically generates receipt with:
+□ Clinic name and address
+□ Clinic contact information
+□ Patient name and ID
+□ Visit date and time
+□ Doctor name
+□ Itemized charges
+□ Payment method
+□ Amount paid
+□ Receipt number
+□ Transaction timestamp
+
+STEP 8: PROVIDE DOCUMENTS TO PATIENT
+□ Print receipt (2 copies - one for patient, one for file)
+□ Print prescription (2 copies - one for pharmacy, one for patient)
+□ Provide additional instructions:
+   □ Diet recommendations
+   □ Lifestyle modifications
+   □ Precautions
+   □ Medication instructions
+
+STEP 9: FOLLOW-UP SCHEDULING
+□ Ask: "Would you like to schedule a follow-up appointment?"
+□ If YES: Schedule using SOP-REC-004
+□ If NO: Inform about rescheduling: "If you need another appointment, just call us"
+
+STEP 10: PATIENT FAREWELL
+□ Thank patient warmly
+□ "We appreciate your visit"
+□ "Take care and follow the doctor's advice"
+□ "Please call if you have any questions"
+□ Wish patient recovery: "Wish you quick recovery"
+
+PAYMENT RECONCILIATION (End of Day):
+□ Count all cash collected
+□ Verify against receipt records
+□ Check card transaction log
+□ Verify UPI deposits
+□ Match insurance claims filed
+□ Prepare payment deposit slip
+□ Record daily collection report
+
+───────────────────────────────────────────────────────────────────────────────
+
+SOP-REC-007: END OF DAY CLOSE-OUT
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Secure clinic and prepare for next day
+TIME: 30-45 minutes (after last patient)
+RESPONSIBLE: Receptionist Lead
+
+STEP 1: PATIENT AREA CLOSE-DOWN
+□ Ensure all patients have departed
+□ Call last appointment patients if running late
+□ Close appointment intake
+□ Lock registration area
+
+STEP 2: FINANCIAL RECONCILIATION
+A. CASH HANDLING
+   □ Count all cash in register
+   □ Separate by denominations (₹1000, ₹500, ₹100, ₹50, ₹20, ₹10, ₹5, ₹1)
+   □ Verify count matches system total
+   □ Prepare deposit slip
+   □ Place in secure envelope
+   □ Lock in safe
+   □ Record deposit amount and time
+
+B. CARD TRANSACTIONS
+   □ Review card machine log
+   □ Verify each transaction amount
+   □ Match with bill receipts
+   □ Flag any declined transactions
+   □ Document any errors/refunds
+
+C. UPI TRANSACTIONS
+   □ Check UPI gateway account
+   □ Verify all transactions posted
+   □ Note any pending transactions
+   □ Document total UPI collection
+
+D. INSURANCE CLAIMS
+   □ List all insurance claims submitted
+   □ Verify claim amounts
+   □ Note patient copies provided
+   □ File claim documentation
+
+STEP 3: GENERATE DAILY COLLECTION REPORT
+Report includes:
+   ┌─────────────────────────────────┐
+   │ DAILY COLLECTION REPORT         │
+   │ Date: [____]                    │
+   ├─────────────────────────────────┤
+   │ Total Consultations: [__]       │
+   │ Total Revenue: ₹[____]          │
+   │ - Cash: ₹[____]                 │
+   │ - Card: ₹[____]                 │
+   │ - UPI: ₹[____]                  │
+   │ - Insurance Claims: ₹[____]     │
+   │ - Pending: ₹[____]              │
+   │                                 │
+   │ New Patients: [__]              │
+   │ Follow-up Patients: [__]        │
+   │ Walk-in Patients: [__]          │
+   │ No-shows: [__]                  │
+   │                                 │
+   │ Average Wait Time: [__ min]     │
+   │ Patient Satisfaction: [___]%    │
+   └─────────────────────────────────┘
+
+STEP 4: RECEPTION AREA CLEANING
+□ Wipe down reception desk
+□ Organize papers and forms
+□ Empty trash bins
+□ Sweep waiting area
+□ Arrange chairs neatly
+□ Dust display items
+□ Clean restroom (check toilet, sink, supplies)
+
+STEP 5: EQUIPMENT SHUTDOWN
+□ Power down reception computer (proper shutdown)
+□ Turn off printer
+□ Close card payment terminal
+□ Switch off waiting area lights
+□ Verify AC/heating set appropriately
+□ Check all doors locked
+
+STEP 6: APPOINTMENT PREPARATION FOR NEXT DAY
+□ Review tomorrow's schedule
+□ Pull medical files for scheduled patients
+□ Count total appointments (expected number)
+□ Check for any cancellations
+□ Print next day's appointment list
+□ Notify reception staff about next day's workload
+
+STEP 7: SYSTEM BACKUP & DOCUMENTATION
+□ Verify system backup completed (automatic)
+□ Check backup completion log
+□ Generate end-of-day system report
+□ Verify all patient data saved
+□ Create backup files if manual backup required
+
+STEP 8: HANDOVER NOTES
+Prepare notes for next day's receptionist:
+□ Pending payments/follow-ups
+□ Patients to contact
+□ Supply reorder needs
+□ System issues encountered
+□ Any special instructions
+
+STEP 9: SECURITY & LOCK-UP
+□ Verify reception area secure
+□ Check all windows/doors locked
+□ Secure patient files in locked cabinet
+□ Ensure valuables in safe
+□ Test alarm system (if applicable)
+□ Set any security systems
+□ Turn off all unnecessary lights
+
+STEP 10: FINAL CHECKLIST
+□ All patients served and departed
+□ Payment processed and reconciled
+□ Daily report generated
+□ Reception area cleaned
+□ Equipment secured
+□ Files organized for next day
+□ Cash secured in safe
+□ All doors locked
+□ System backed up
+□ System logged out
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 2: DOCTOR STANDARD OPERATING PROCEDURES
+═══════════════════════════════════════════════════════════════════════════════
+
+SOP-DOC-001: MORNING PREPARATION & SCHEDULE REVIEW
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Prepare for daily consultations
+TIME: 15-20 minutes (8:30 AM - 8:50 AM)
+RESPONSIBLE: Doctor
+
+STEPS:
+1. System Access
+   □ Log into clinic management system
+   □ View today's appointment schedule
+   □ Count total patients (expected: 20-25)
+
+2. Schedule Analysis
+   □ Identify new patients (mark for extended time)
+   □ Identify complex cases (mark for careful review)
+   □ Note any special conditions/allergies
+   □ Check for any rescheduled/additional patients
+
+3. Room Preparation
+   □ Verify consultation room is clean
+   □ Check examination equipment:
+     • BP monitor (calibrated)
+     • Thermometer (working)
+     • Pulse oximeter
+     • Reflex hammer
+     • Tongue depressor
+     • Stethoscope
+   □ Ensure adequate seating for patient and attendant
+   □ Verify privacy curtains/windows
+   □ Check patient chart storage
+
+4. Documentation Review
+   □ Review patient files in order
+   □ Read previous consultation notes
+   □ Check medication history
+   □ Identify any allergies (prominently marked)
+   □ Note any ongoing treatment plans
+
+5. Preparation Complete Checklist
+   □ Schedule reviewed and understood
+   □ New vs. follow-up patients identified
+   □ Equipment checked and functional
+   □ Patient files organized
+   □ Room clean and private
+   □ Ready for first patient
+
+───────────────────────────────────────────────────────────────────────────────
+
+SOP-DOC-002: PATIENT CONSULTATION PROTOCOL
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Conduct comprehensive patient consultation
+TIME: 20-30 minutes per patient
+RESPONSIBLE: Doctor
+
+CONSULTATION PHASES:
+
+PHASE 1: WELCOME & RAPPORT BUILDING (2-3 minutes)
+□ Stand and greet patient with handshake
+□ "Welcome, I'm Dr. [Name]"
+□ Invite to sit comfortably
+□ Review pre-consultation form
+□ "I see you came in with [chief complaint]"
+□ Establish comfortable environment
+
+PHASE 2: CHIEF COMPLAINT EXPLORATION (3-5 minutes)
+Listen carefully:
+□ "Tell me more about what brought you in today"
+□ Allow patient to speak uninterrupted initially
+□ Ask clarifying questions:
+  • "When did this start?"
+  • "How did it begin?"
+  • "What makes it better/worse?"
+  • "On a scale of 1-10, how severe?"
+  • "How has this affected your daily life?"
+□ Document exact patient words (quote verbatim)
+□ Take notes in patient file
+
+PHASE 3: ASSOCIATED SYMPTOMS (2-3 minutes)
+□ "Besides [chief complaint], are there any other symptoms?"
+□ Systematize inquiry:
+  • General: Fever, chills, weight changes
+  • Systemic: Energy, appetite, sleep
+  • Related: Any other concerns
+□ Document all symptoms with onset dates
+
+PHASE 4: PAST MEDICAL HISTORY REVIEW (3-5 minutes)
+□ "Have you had any major illnesses in the past?"
+□ Review from patient file:
+  • Previous diagnoses
+  • Surgical history
+  • Hospitalizations
+  • Injuries/accidents
+  • Chronic conditions
+□ Ask: "Any new diagnoses since we last saw you?"
+□ Update medical history if changed
+
+PHASE 5: MEDICATION & ALLERGY CHECK (2-3 minutes)
+□ "What medications are you currently taking?"
+□ Review and update medication list:
+  • Prescription medications
+  • Over-the-counter medicines
+  • Herbal/Ayurvedic medicines
+  • Supplements
+□ CRITICAL: "Do you have any allergies to medicines?"
+□ Document allergies prominently
+□ Ask about reaction type (rash, itching, anaphylaxis, etc.)
+
+PHASE 6: LIFESTYLE & HABITS (3-5 minutes)
+□ "How's your daily routine?"
+□ Ask about:
+  • Sleep: Quality, hours, regularity
+  • Diet: Type (veg/non-veg), meal timing, preferences
+  • Exercise: Type, frequency, intensity
+  • Stress: Level, sources, coping
+  • Substance use: Tea, coffee, alcohol, tobacco, other
+□ Note any unhealthy patterns
+
+PHASE 7: PHYSICAL EXAMINATION (8-10 minutes)
+A. GENERAL OBSERVATION
+   □ Note patient appearance:
+     • Posture, gait
+     • Skin color, complexion
+     • Nutritional status
+     • Emotional state
+     • Obvious deformities/issues
+
+B. VITAL SIGNS VERIFICATION
+   □ Recheck BP, temperature, pulse, respiratory rate
+   □ Note any abnormalities
+   □ Compare with baseline (if available)
+
+C. AYURVEDIC ASSESSMENT
+   □ Prakriti observation (body type, features)
+   □ Current dosha imbalance
+   □ Tongue examination (color, coating, texture)
+   □ Nail examination
+   □ Pulse examination (Nadi Pariksha):
+     • Palpate at wrist
+     • Identify dosha characteristics
+     • Note Gati (movement), Vega (speed), Bala (strength)
+
+D. SYSTEM-SPECIFIC EXAMINATION
+   Based on chief complaint:
+   □ Respiratory: Breath sounds, chest expansion
+   □ Cardiac: Heart rate, rhythm
+   □ Abdominal: Palpation, tenderness, organs
+   □ Locomotor: Joint range of motion, strength
+   □ Neurological: Reflexes, sensation, coordination
+
+E. PALPATION & PERCUSSION
+   □ Examine abdomen for tenderness
+   □ Check lymph nodes
+   □ Examine extremities
+   □ Note any abnormal findings
+
+PHASE 8: DIAGNOSIS & ASSESSMENT (3-5 minutes)
+□ Synthesize all findings
+□ Formulate Ayurvedic diagnosis (Roga)
+□ Identify dosha involvement
+□ Note affected tissues (Dushya)
+□ Consider: Primary vs. Differential vs. Provisional diagnosis
+□ Document diagnosis clearly in patient file
+
+PHASE 9: INVESTIGATION ORDERING (if needed) (2-3 minutes)
+□ Determine if lab tests necessary
+□ Order specific tests:
+  • Blood tests (CBC, biochemistry)
+  • Imaging (X-ray, ultrasound)
+  • Specialized tests
+□ Provide test requisition to patient
+□ Explain: "These tests will help us confirm the diagnosis"
+□ Note test order in system
+
+PHASE 10: TREATMENT PLANNING (5-8 minutes)
+A. EXPLAIN DIAGNOSIS
+   □ In simple language patient understands:
+     • "You have [diagnosis]"
+     • "This is caused by [factors]"
+     • "Here's how we'll treat it"
+
+B. TREATMENT APPROACH
+   □ Ayurvedic treatment options:
+     • Herbal medicines
+     • Diet modifications
+     • Lifestyle changes
+     • Panchkarma procedures (if needed)
+   □ Expected outcome
+   □ Timeline for improvement
+
+C. EXPLAIN BENEFITS/RISKS
+   □ Expected benefits of treatment
+   □ Possible side effects
+   □ Any precautions
+   □ "Any questions about this plan?"
+
+PHASE 11: PRESCRIPTION WRITING (3-5 minutes)
+□ Prescribe medicines:
+  • Medicine name (generic + brand)
+  • Dosage (quantity per dose)
+  • Frequency (times per day)
+  • Duration (days/weeks/months)
+  • Instructions (before/after food, with water, etc.)
+  • Any contraindications
+□ Write legibly on prescription pad
+□ Sign prescription
+□ Provide copy to patient
+□ Provide copy to pharmacy
+
+PHASE 12: LIFESTYLE COUNSELING (3-5 minutes)
+□ Diet recommendations:
+  • Foods to eat
+  • Foods to avoid
+  • Meal timing
+  • Water intake
+
+□ Lifestyle modifications:
+  • Exercise type and duration
+  • Sleep recommendations
+  • Stress management
+  • Daily routine optimization
+
+□ Precautions:
+  • Activities to avoid
+  • Situations to be cautious about
+  • When to seek immediate care
+
+PHASE 13: FOLLOW-UP PLANNING (2-3 minutes)
+□ Discuss follow-up schedule:
+  • "Come back in [X] days/weeks"
+  • "Call me if symptoms worsen"
+  • "Let me know about any side effects"
+□ Schedule follow-up appointment (receptionist will book)
+□ Explain: "If you don't improve in [timeframe], call us"
+
+PHASE 14: PATIENT DEPARTURE (1-2 minutes)
+□ Summarize treatment plan
+□ Answer final questions
+□ Thank patient
+□ "Take care and follow the recommendations"
+□ "See you at your next appointment"
+□ Send patient to reception for billing
+
+CONSULTATION DOCUMENTATION:
+Document in patient file:
+✓ Chief complaint and duration
+✓ Associated symptoms
+✓ Relevant history
+✓ Physical examination findings
+✓ Vital signs
+✓ Pulse diagnosis (Nadi Pariksha) findings
+✓ Assessment/Diagnosis
+✓ Plan (investigations, treatment, follow-up)
+✓ Medications prescribed
+✓ Advice given
+✓ Doctor signature and date
+
+CONSULTATION QUALITY CHECKS:
+✓ Patient feels heard and understood
+✓ Clear diagnosis explained
+✓ Treatment plan is logical and explained
+✓ Patient confident in treatment
+✓ Follow-up clearly scheduled
+✓ All concerns addressed
+✓ Documentation complete and legible
+
+───────────────────────────────────────────────────────────────────────────────
+
+SOP-DOC-003: END OF DAY DOCTOR DUTIES
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Complete documentation and prepare for next day
+TIME: 15-20 minutes
+RESPONSIBLE: Doctor
+
+STEPS:
+1. Patient File Review
+   □ Review all patient files from today
+   □ Ensure all notes are complete
+   □ Verify all prescriptions issued
+   □ Check all follow-ups scheduled
+
+2. Documentation Completion
+   □ Complete any pending patient notes
+   □ Sign all documentation
+   □ Ensure dates and times recorded
+   □ Verify legibility
+
+3. Prescription Verification
+   □ Ensure all prescriptions clearly written
+   □ Verify drug names, doses, frequencies
+   □ Check expiration (date and timeline)
+   □ Ensure patient copy provided
+
+4. System Data Entry
+   □ Enter diagnosis data in system
+   □ Record treatment plans
+   □ Note any follow-up requirements
+   □ Flag any critical cases
+
+5. Equipment Cleaning & Maintenance
+   □ Clean examination equipment
+   □ Sanitize stethoscope, reflex hammer
+   □ Dispose of used materials (tongue depressors, etc.)
+   □ Check equipment for any damage
+
+6. Room Organization
+   □ Organize patient files
+   □ Store files in secure location
+   □ Ensure room is clean for next day
+   □ Restock supplies if needed
+
+7. Next Day Preparation
+   □ Review tomorrow's schedule
+   □ Note any complex cases
+   □ Flag any follow-ups for specific patients
+   □ Prepare mentally for next day
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 3: PHARMACIST STANDARD OPERATING PROCEDURES
+═══════════════════════════════════════════════════════════════════════════════
+
+SOP-PHARM-001: MORNING INVENTORY CHECK & PREPARATION
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Verify medicine stock and prepare for daily dispensing
+TIME: 20-30 minutes (8:00 AM - 8:30 AM)
+RESPONSIBLE: Pharmacist
+
+STEPS:
+1. System Access
+   □ Log into pharmacy management system
+   □ Review overnight orders (if any)
+   □ Check medicine delivery status
+
+2. Critical Stock Check
+   Check top 20 frequently used medicines:
+   □ Verify stock levels are adequate
+   □ Cross-reference with system
+   □ Note any low-stock items
+   □ Flag items needing urgent reorder
+
+3. Expiry Date Audit
+   □ Scan shelf labels for expiry dates
+   □ Identify medicines expiring within 30 days
+   □ Remove expired medicines
+   □ Log expired items for disposal
+   □ Document wastage in system
+
+4. Storage Condition Verification
+   □ Check refrigeration status (if needed)
+   □ Verify temperature is stable
+   □ Ensure all medicines stored properly
+   □ Check for any damaged packaging
+   □ Ensure proper labeling on all items
+
+5. Equipment Functionality
+   □ Test weighing scales (calibration)
+   □ Verify computer system operational
+   □ Check medicine counter layout
+   □ Ensure adequate lighting
+   □ Verify hand sanitizer, gloves available
+
+6. Preparation Complete Checklist
+   □ Inventory reviewed
+   □ Low stock items identified and flagged
+   □ Expired medicines removed
+   □ Storage conditions verified
+   □ Equipment functional
+   □ Ready for dispensing
+
+───────────────────────────────────────────────────────────────────────────────
+
+SOP-PHARM-002: PRESCRIPTION VERIFICATION & PROCESSING
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Accurately verify and process prescriptions
+TIME: 5-10 minutes per prescription
+RESPONSIBLE: Pharmacist
+
+STEP 1: PRESCRIPTION RECEIPT
+□ Receive prescription from patient or receptionist
+□ Verify prescription is signed by licensed doctor
+□ Check prescription date (must be current, not dated)
+□ Identify patient name and ID number
+□ Ensure prescription is legible
+□ If prescription illegible → Ask doctor for clarification
+
+STEP 2: PRESCRIPTION VERIFICATION
+A. PATIENT VERIFICATION
+   □ Compare patient name on prescription with ID
+   □ Check for any patient-specific notes
+   □ Verify age (especially for pediatric dosing)
+   □ Note any special conditions/allergies
+
+B. DOCTOR VERIFICATION
+   □ Confirm prescribing doctor is licensed
+   □ Verify doctor's name and signature
+   □ Check against list of authorized doctors
+   □ Report if unauthorized doctor
+
+C. MEDICINE VERIFICATION
+   For each medicine prescribed:
+   □ Verify medicine name (generic + brand)
+   □ Confirm medicine is in stock
+   □ Verify dosage is appropriate
+   □ Check medicine expiry date
+   □ Verify quantity is sufficient
+   □ Note if substitution needed
+
+STEP 3: CONTRAINDICATION & INTERACTION CHECK
+A. PATIENT ALLERGY CHECK
+   □ Review patient allergy history
+   □ Cross-reference with prescribed medicines
+   □ Flag if any contraindication
+   □ Alert patient and doctor if issue
+
+B. DRUG-DRUG INTERACTION CHECK
+   □ Enter all current medicines in system
+   □ System auto-checks for interactions
+   □ Review interaction severity:
+     • Minor: Proceed with caution
+     • Moderate: May need dose adjustment
+     • Severe: Cannot dispense - consult doctor
+   □ Document any interactions
+
+C. DUPLICATE THERAPY CHECK
+   □ Ensure no duplicate medicines prescribed
+   □ Check current medications for duplicates
+   □ Alert if duplicate dosing identified
+
+STEP 4: DOSAGE APPROPRIATENESS VERIFICATION
+□ Check dose against clinical guidelines:
+   • Standard adult dosing
+   • Age-adjusted dosing (if pediatric)
+   • Renal/hepatic adjustment (if needed)
+□ Verify frequency appropriate
+□ Verify duration appropriate
+□ Flag if dosage seems unusually high/low
+
+STEP 5: INSURANCE/FORMULARY CHECK
+If patient has insurance:
+□ Verify medicine is covered under insurance
+□ Check if prior authorization needed
+□ Verify formulary status
+□ Note any coverage limitations
+□ Calculate patient's financial responsibility
+
+STEP 6: PRESCRIPTION ACCEPTANCE DECISION
+□ If all checks pass → APPROVE for dispensing
+□ If issues identified:
+   - MINOR ISSUE → Contact doctor for clarification
+   - MAJOR ISSUE → REFUSE dispensing, contact doctor
+   - PATIENT REQUEST → Discuss with doctor
+□ Document any issues and resolutions
+
+STEP 7: ENTER INTO SYSTEM
+□ Create prescription record in pharmacy system
+□ Enter all medicine details
+□ Set quantity to dispense
+□ Flag any special instructions
+□ Note any warnings/precautions
+
+───────────────────────────────────────────────────────────────────────────────
+
+SOP-PHARM-003: MEDICINE DISPENSING & LABELING
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Accurately dispense and label medicines
+TIME: 8-10 minutes per prescription
+RESPONSIBLE: Pharmacist
+
+STEP 1: PRESCRIPTION SETUP
+□ Place prescription on work counter
+□ Clear workspace
+□ Gather materials:
+   □ Medicine bottles/packets
+   □ Weighing scales
+   □ Labels
+   □ Printer (for label generation)
+   □ Hand sanitizer
+
+STEP 2: MEDICINE RETRIEVAL
+For each medicine in prescription:
+
+□ Locate correct medicine:
+  • Verify medicine name on bottle
+  • Verify strength/concentration
+  • Verify batch number
+  • Verify expiry date
+
+□ Check quantity needed:
+  • Dose x Frequency x Duration
+  • Example: 2 tablets x 3 times x 10 days = 60 tablets
+
+□ Verify sufficient stock available
+
+STEP 3: MEDICINE MEASUREMENT/COUNTING
+A. FOR TABLETS/CAPSULES
+   □ Use tablet counter or count manually
+   □ Count required quantity carefully
+   □ Verify count twice for accuracy
+   □ Place in dispensing container
+
+B. FOR LIQUIDS
+   □ Use calibrated measuring cup
+   □ Fill to exact required volume
+   □ Transfer to dispensing bottle
+   □ Verify volume accurate
+
+C. FOR POWDERS
+   □ Use weighing scale (calibrated)
+   □ Weigh required quantity
+   □ Transfer to dispensing packet
+   □ Verify weight accurate
+
+D. FOR CREAMS/OINTMENTS
+   □ Use measuring spatula if needed
+   □ Transfer to dispensing container
+   □ Ensure clean container
+
+STEP 4: GENERATE MEDICINE LABEL
+System generates label with:
+□ Patient name and ID
+□ Medicine name (generic + brand)
+□ Strength and form
+□ Dosage: "X tablet(s)/spoon(s)"
+□ Frequency: "X times daily"
+□ Instructions:
+  • "Take after meals" OR "Take on empty stomach"
+  • "Take with water"
+  • "Take with milk" (if advised)
+□ Warnings:
+  • "May cause drowsiness"
+  • "Don't operate heavy machinery"
+  • "Avoid exposure to sun"
+□ Duration: "X days" OR "X weeks"
+□ Expiry date (if relevant)
+□ Interaction warnings (if any)
+□ Storage instructions:
+  • "Store in cool, dry place"
+  • "Keep in refrigerator" (if needed)
+  • "Keep away from light"
+□ Side effects (common ones)
+□ When to contact doctor:
+  • "Severe allergic reaction"
+  • "Persistent vomiting"
+  • "Severe rash"
+□ Pharmacy contact number
+□ Date dispensed
+□ Pharmacist initials
+
+STEP 5: LABEL PLACEMENT
+□ Print label clearly and legibly
+□ Apply label to medicine bottle/packet
+□ Ensure label is secure (won't peel off)
+□ Verify patient name matches prescription
+□ Verify medicine name matches prescription
+
+STEP 6: MEDICINE ORGANIZATION
+□ Group all medicines for same patient together
+□ Organize in order of administration (if multiple)
+□ Place in dispensing bag or box
+□ Ensure medicines won't spill or damage
+
+───────────────────────────────────────────────────────────────────────────────
+
+SOP-PHARM-004: PATIENT COUNSELING & HANDOFF
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Counsel patient on medicine use and ensure understanding
+TIME: 5-10 minutes per patient
+RESPONSIBLE: Pharmacist
+
+STEP 1: PATIENT GREETING
+□ Call patient name
+□ Greet warmly and professionally
+□ "I'm [Pharmacist Name], I'll explain your medicines"
+□ Invite to counseling area
+□ Ensure privacy for counseling
+
+STEP 2: PRESCRIPTION OVERVIEW
+□ Show prescription to patient
+□ Point to each medicine
+□ "You have [X] medicines today"
+□ "Let me explain how to take each one"
+
+STEP 3: MEDICINE-BY-MEDICINE COUNSELING
+For each medicine:
+
+A. PURPOSE EXPLANATION
+   □ "This medicine is for [condition]"
+   □ "It will help with [symptom]"
+   □ Explain in patient's language/understanding level
+
+B. DOSAGE INSTRUCTION
+   □ Show exact quantity/amount:
+     • Hold up tablet and show "This is one tablet"
+     • Show liquid amount with measuring spoon
+   □ "Take [X] of this medicine"
+   □ "Take it [X] times a day"
+   □ Demonstrate timing:
+     • "Morning after breakfast"
+     • "Afternoon at lunch"
+     • "Evening with dinner"
+   □ Use visual aids if helpful
+
+C. ADMINISTRATION INSTRUCTIONS
+   □ "Take with water"
+   □ "Take after meals" OR "Take on empty stomach"
+   □ "Swallow whole" or "Can crush and mix"
+   □ "Take with milk" (if applicable)
+   □ Important: "Don't skip doses"
+
+D. DURATION
+   □ "Take for [X] days"
+   □ "Complete full course even if feeling better"
+   □ "Don't stop medicine without doctor's advice"
+
+E. STORAGE INSTRUCTIONS
+   □ "Keep in cool, dry place"
+   □ "Keep away from light" (if needed)
+   □ "Keep in refrigerator" (if needed)
+   □ "Keep out of reach of children"
+
+F. SIDE EFFECTS
+   □ "Common side effects might include:"
+     • [List likely side effects]
+   □ "These usually go away"
+   □ "If side effects persist, call doctor"
+
+G. PRECAUTIONS/WARNINGS
+   □ "Don't take if you're allergic"
+   □ "Tell us if you develop rash or itching"
+   □ "May cause drowsiness - avoid driving"
+   □ "Don't take with alcohol"
+   □ Any other important warnings
+
+H. INTERACTIONS/CONFLICTS
+   □ If alcohol: "Avoid alcohol while taking this medicine"
+   □ If dairy: "Don't take with milk" (if applicable)
+   □ "Take 2 hours away from other medicines" (if needed)
+
+STEP 4: VERIFY UNDERSTANDING
+□ Ask patient to repeat back instructions:
+  • "Tell me when you'll take the morning dose"
+  • "How many tablets will you take each time?"
+  • "What should you do if you miss a dose?"
+□ Answer any questions
+□ Clarify any misunderstandings
+□ "Do you have any other questions?"
+
+STEP 5: SPECIAL SITUATIONS COUNSELING
+A. MISSED DOSE
+   □ "If you miss a dose:"
+   □ "Take it as soon as you remember"
+   □ "Unless it's close to next dose time"
+   □ "Don't double the dose"
+
+B. OVERDOSE
+   □ "If you accidentally take too much:"
+   □ "Call poison control immediately"
+   □ Phone number: [provide if applicable]
+
+C. WHEN TO CONTACT DOCTOR
+   □ "Call doctor if:"
+   □ "Symptoms don't improve in [X] days"
+   □ "Severe side effects develop"
+   □ "You think you're having an allergic reaction"
+
+STEP 6: PROVIDE WRITTEN INSTRUCTIONS
+□ Give printed medicine counseling sheet
+□ Include:
+   • Medicine names
+   • Dosages
+   • Timing
+   • Special instructions
+   • Contact number
+□ Encourage patient to take home
+□ "Keep this for reference"
+
+STEP 7: COLLECTION POINT & BILLING
+□ "Please go to the reception desk"
+□ "They'll process your billing"
+□ Hand over medicines in organized manner
+□ Provide receipt if payment made at pharmacy
+□ "Thank you for visiting our clinic"
+
+STEP 8: DOCUMENTATION
+□ Record in pharmacy system:
+   □ Medicines dispensed
+   □ Quantity dispensed
+   □ Pharmacist counseling given
+   □ Patient understanding verified
+   □ Any special notes
+   □ Time of dispensing
+
+───────────────────────────────────────────────────────────────────────────────
+
+SOP-PHARM-005: END OF DAY PHARMACY CLOSE-OUT
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Secure pharmacy and prepare inventory for next day
+TIME: 30-45 minutes
+RESPONSIBLE: Pharmacist
+
+STEPS:
+1. Prescription Processing Completion
+   □ Verify all prescriptions processed
+   □ Review any held/pending prescriptions
+   □ Note follow-up prescriptions
+   □ Document any issues
+
+2. Inventory COUNT & RECONCILIATION
+   □ Count actual inventory in stock
+   □ Compare with system records
+   □ Investigate any discrepancies
+   □ Adjust records if needed
+
+3. STOCK LEVEL ASSESSMENT
+   □ Review all medicine stock levels
+   □ Identify items below minimum threshold
+   □ Prepare list for reorder
+   □ Contact suppliers if urgent stock needed
+
+4. EXPIRY DATE CHECK
+   □ Verify no expired medicines on shelf
+   □ Remove any near-expiry items
+   □ Log for disposal
+   □ Update system
+
+5. FINANCIAL RECONCILIATION
+   □ Total medicines dispensed
+   □ Calculate total medicine revenue
+   □ Record in system
+   □ Verify against billing records
+
+6. PHARMACY CLEANING
+   □ Clean medicine counter
+   □ Wipe all shelves
+   □ Sweep floor
+   □ Dispose of waste properly
+   □ Remove dispensing containers
+
+7. EQUIPMENT MAINTENANCE
+   □ Clean weighing scales
+   □ Wipe down measuring equipment
+   □ Check refrigeration temperature (if needed)
+   □ Verify no equipment damage
+
+8. SECURITY & LOCK-UP
+   □ Secure all medicine storage
+   □ Lock cabinet containing controlled substances
+   □ Turn off lights
+   □ Lock pharmacy area
+   □ Verify security
+
+═══════════════════════════════════════════════════════════════════════════════
+SECTION 4: ADMIN STANDARD OPERATING PROCEDURES
+═══════════════════════════════════════════════════════════════════════════════
+
+SOP-ADMIN-001: MORNING SYSTEM STARTUP & DASHBOARD REVIEW
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Verify system operational and review clinic status
+TIME: 20-30 minutes (7:30 AM - 8:00 AM)
+RESPONSIBLE: Admin/Operations Manager
+
+STEPS:
+1. SYSTEM STARTUP
+   □ Boot up main server/system
+   □ Verify database connectivity
+   □ Check internet connectivity
+   □ Verify all systems operational
+   □ Test backup systems
+
+2. DASHBOARD REVIEW
+   View daily dashboard showing:
+   □ Total appointments for today
+   □ Patient count (new vs. returning)
+   □ Doctor schedules
+   □ Pharmacy status
+   □ Any system alerts
+
+3. CRITICAL ALERTS CHECK
+   Review any overnight alerts:
+   □ System errors or issues
+   □ Failed transactions
+   □ Delayed backups
+   □ Security alerts
+   □ Equipment malfunctions
+
+4. STAFF PRESENCE VERIFICATION
+   □ Verify doctor presence/on-time arrival
+   □ Check receptionist arrival
+   □ Verify pharmacist arrival
+   □ Note any absences
+   □ Arrange cover if needed
+
+5. INVENTORY ALERTS
+   □ Check low-stock alerts
+   □ Review medicine orders
+   □ Verify pending deliveries
+   □ Check equipment maintenance needs
+
+6. FACILITY CHECK
+   □ Verify building access systems working
+   □ Check security cameras operational
+   □ Verify air conditioning/heating
+   □ Check lighting throughout clinic
+   □ Verify fire safety equipment accessible
+
+───────────────────────────────────────────────────────────────────────────────
+
+SOP-ADMIN-002: FINANCIAL RECONCILIATION & REPORTING
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Reconcile daily collections and generate financial reports
+TIME: 45-60 minutes (end of day + next morning)
+RESPONSIBLE: Admin/Finance Officer
+
+DAILY END-OF-DAY RECONCILIATION:
+
+STEP 1: COLLECT PAYMENT DATA
+From receptionist/billing staff:
+□ Daily cash deposit slip
+□ Credit card transaction log
+□ UPI transaction report
+□ Insurance claim submissions
+
+STEP 2: CASH RECONCILIATION
+□ Verify cash deposit amount
+□ Compare with system cash transactions
+□ Investigate any discrepancies
+□ Document deposit location and time
+□ Record cash deposit confirmation
+
+STEP 3: CARD TRANSACTION VERIFICATION
+□ Generate card transaction report from POS
+□ Verify each transaction amount
+□ Match transactions with receipts
+□ Check for any reversed/failed transactions
+□ Note any unusual transactions
+□ Confirm card processor deposit
+
+STEP 4: UPI TRANSACTION VERIFICATION
+□ Download UPI transaction history
+□ Verify all UPI payments received
+□ Match with clinic records
+□ Check for delayed postings
+□ Note any pending transfers
+
+STEP 5: INSURANCE CLAIMS TRACKING
+□ List all insurance claims submitted
+□ Verify claim amounts
+□ Track claim status
+□ Note any rejections/issues
+□ Follow up on pending claims
+
+STEP 6: DAILY REVENUE REPORT GENERATION
+Generate report showing:
+   ┌──────────────────────────────────┐
+   │ DAILY FINANCIAL SUMMARY          │
+   │ Date: [____]                     │
+   ├──────────────────────────────────┤
+   │ REVENUE                          │
+   │ Consultations:     ₹[____]      │
+   │ Medicines:         ₹[____]      │
+   │ Treatments:        ₹[____]      │
+   │ Lab Tests:         ₹[____]      │
+   │ ────────────────────────         │
+   │ TOTAL REVENUE:     ₹[____]      │
+   ├──────────────────────────────────┤
+   │ PAYMENT BREAKDOWN                │
+   │ Cash:              ₹[____]      │
+   │ Card:              ₹[____]      │
+   │ UPI:               ₹[____]      │
+   │ Insurance:         ₹[____]      │
+   │ Pending:           ₹[____]      │
+   ├──────────────────────────────────┤
+   │ PATIENT STATISTICS               │
+   │ Total Patients:    [__]          │
+   │ New Patients:      [__]          │
+   │ Follow-ups:        [__]          │
+   │ Walk-ins:          [__]          │
+   │ No-shows:          [__]          │
+   ├──────────────────────────────────┤
+   │ METRICS                          │
+   │ Average Revenue/Patient: ₹[___]  │
+   │ Collection Rate: [___]%          │
+   │ Avg Wait Time: [__] min          │
+   └──────────────────────────────────┘
+
+STEP 7: VARIANCE ANALYSIS
+If actual differs from expected:
+□ Investigate variance reasons
+□ Check for billing errors
+□ Review discounts/waivers given
+□ Note any unusual transactions
+□ Document findings
+
+STEP 8: BANK RECONCILIATION (Periodic)
+Monthly:
+□ Obtain bank statement
+□ Compare with clinic records
+□ Reconcile deposits
+□ Identify any bank fees
+□ Verify all transactions posted
+
+STEP 9: ACCOUNTS PAYABLE TRACKING
+□ Record all clinic expenses
+□ Categorize expenses:
+   • Medicine purchases
+   • Equipment maintenance
+   • Facility costs
+   • Staff salaries (processed separately)
+   • Utilities
+   • Other operational costs
+
+───────────────────────────────────────────────────────────────────────────────
+
+SOP-ADMIN-003: STAFF SCHEDULING & PERFORMANCE MANAGEMENT
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Manage staff schedules and track performance
+TIME: 30-45 minutes (typically done weekly/monthly)
+RESPONSIBLE: Admin/HR Manager
+
+WEEKLY SCHEDULING:
+
+STEP 1: SCHEDULE PLANNING
+□ Review doctor availability for next week
+□ Note any planned absences
+□ Identify peak/slow days
+□ Plan staffing levels accordingly
+
+STEP 2: SHIFT ASSIGNMENT
+□ Assign reception staff shifts
+□ Assign pharmacy staff schedules
+□ Assign cleaning/support staff
+□ Verify coverage for all time periods
+□ Ensure no gaps in coverage
+
+STEP 3: SCHEDULE COMMUNICATION
+□ Post schedule in staff area
+□ Email schedule to staff
+□ Confirm staff receipt of schedule
+□ Address any conflicts
+□ Finalize schedule 1 week in advance
+
+PERFORMANCE TRACKING:
+
+STEP 4: DAILY PERFORMANCE METRICS
+Track for each staff member:
+□ Attendance (on-time, absence)
+□ Patient feedback score
+□ Tasks completed
+□ Quality of work
+□ Teamwork/collaboration
+□ Customer service rating
+
+STEP 5: MONTHLY PERFORMANCE REVIEW
+□ Compile monthly metrics for each staff
+□ Calculate performance score
+□ Identify top performers
+□ Identify performance issues
+□ Plan corrective actions if needed
+□ Plan recognition/rewards
+□ Schedule performance reviews with staff
+
+───────────────────────────────────────────────────────────────────────────────
+
+SOP-ADMIN-004: END OF DAY COMPLIANCE & AUDIT
+───────────────────────────────────────────────────────────────────────────────
+PURPOSE: Ensure clinic compliance and security
+TIME: 30-45 minutes
+RESPONSIBLE: Admin Manager
+
+STEPS:
+1. REGULATORY COMPLIANCE CHECK
+   □ Verify all records properly maintained
+   □ Check patient confidentiality maintained
+   □ Verify prescription records complete
+   □ Check doctor licenses current
+   □ Verify pharmacy licenses current
+   □ Review any compliance issues
+
+2. SECURITY AUDIT
+   □ Verify all patient data secured
+   □ Check access logs for unauthorized access
+   □ Verify backup systems operational
+   □ Check for security breaches
+   □ Review system logs for anomalies
+
+3. QUALITY ASSURANCE CHECK
+   □ Random patient file audit
+   □ Verify all documentation complete
+   □ Check for prescription errors
+   □ Review patient satisfaction comments
+   □ Identify improvement areas
+
+4. FACILITY INSPECTION
+   □ Verify cleanliness standards met
+   □ Check infection control practices
+   □ Verify equipment maintenance
+   □ Check for safety hazards
+   □ Review waste disposal
+
+5. DOCUMENTATION AUDIT
+   □ Verify all patient files accessible
+   □ Check file organization
+   □ Verify records retention policy
+   □ Identify any missing records
+   □ Archive completed files appropriately
+
+═══════════════════════════════════════════════════════════════════════════════
+END OF SOP DOCUMENTATION
+═══════════════════════════════════════════════════════════════════════════════
+
+This comprehensive SOP document covers:
+✓ Receptionist: 7 detailed SOPs (registration, check-in, scheduling, pre-consultation, billing)
+✓ Doctor: 3 detailed SOPs (morning prep, consultation, end-of-day)
+✓ Pharmacist: 5 detailed SOPs (inventory, verification, dispensing, counseling, close-out)
+✓ Admin: 4 detailed SOPs (system startup, financials, staffing, compliance)
+
+Total: 19 detailed Standard Operating Procedures with step-by-step instructions
