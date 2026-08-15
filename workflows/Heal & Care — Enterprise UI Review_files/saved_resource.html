@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<!-- saved from url=(0253)https://0903545a-5f7f-489d-9528-de2669f66b44.frame.claudeusercontent.com/_f/1785166479-11f1/?__frame_t=etJkTSUwfHWDS_4opEh71axB.5f480951-943b-45aa-931e-cd47679276ae.4de986eb-9844-4692-be68-0ac926de41d0.1785170094&__frame_v=manifest.ec369d2e020e53f6.json -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><!-- frame-runtime --><!--<base href="/_f/1785166479-11f1/">--><base href="."><script>window.__FRAME_PREAMBLE={"capabilities":{"downloads":"downloads.BABDwU1K.js","mcp":"mcp.hoz5jxDa.js","permissions":"permissions.ByA9Fd8x.js","self":"self.D3u1zjZe.js","user":"user.Cp1-RnjB.js"},"transforms":"_transforms.DYk1Ltlh.js","comments":"_comments.DiwQajF_.js","translate":"_translate.C5leZL2A.js"}</script><script>(function(){"use strict";const Ee="modulepreload",we=function(e){return"/"+e},Se={},ee=function(t,n,l){let i=Promise.resolve();function s(f){const c=new Event("vite:preloadError",{cancelable:!0});if(c.payload=f,window.dispatchEvent(c),!c.defaultPrevented)throw f}return i.then(f=>{for(const c of f||[])c.status==="rejected"&&s(c.reason);return t().catch(s)})},te=["light","dark","system"];function ne(e){if(e===null||typeof e!="object")return!1;const t=e.__frame_init;return t!==null&&typeof t=="object"}function W(e){return e!==null&&typeof e=="object"&&e.__frame_size_poke===!0}function re(e){if(e===null||typeof e!="object")return!1;const t=e.__frame_theme;if(t===null||typeof t!="object")return!1;const n=t.theme;return typeof n=="string"&&te.includes(n)}function se(e){try{typeof reportError=="function"?reportError(e):setTimeout(()=>{throw e},0)}catch{}}const oe=Object.freeze(Object.assign(Object.create(null),{user:Object.freeze(Object.assign(Object.create(null),{id:null,isOwner:!1,canEdit:!1,name:null,avatarUrl:null,email:null}))}));function Y(e){if(window===top||e.type==="auxclick"&&e.button!==1)return;const t=e.composedPath?e.composedPath():[e.target];let n=null;for(let f=0;f<t.length;f++){const c=t[f];if(c&&c.matches&&c.matches("a[href],area[href]")){n=c;break}}if(!n&&e.target&&e.target.closest&&(n=e.target.closest("a[href],area[href]")),!n)return;const l=n.getAttribute("href");if(!l)return;let i,s;try{i=new URL(l,document.baseURI),s=new URL(document.baseURI).origin}catch{return}(i.protocol==="http:"||i.protocol==="https:")&&i.origin!==s&&(e.preventDefault(),parent.postMessage({__frame_nav:!0,url:i.href},"*"))}const K={};function D(e){if(window===top)return;const t=Date.now();t-(K[e]||0)<500||(K[e]=t,parent.postMessage({__frame_engaged:!0,kind:e},"*"))}const ie=2e3,x=["wheel","touchstart","touchmove","keydown","pointerdown"];let J=0;function ae(e){e.isTrusted&&(J=Date.now())}function ce(){addEventListener("click",Y,!0),addEventListener("auxclick",Y,!0)}function le(){for(let e=0;e<x.length;e++)addEventListener(x[e],ae,{capture:!0,passive:!0});addEventListener("scroll",e=>{e.isTrusted&&Date.now()-J<ie&&D("scroll")},{capture:!0,passive:!0}),addEventListener("pointermove",e=>{e.isTrusted&&D("pointer")},{capture:!0,passive:!0}),addEventListener("click",e=>{e.isTrusted&&D("click")},{capture:!0,passive:!0})}const I="__frame_scroll",ue=150,fe=310,de=160,me=3e4;function pe(){let e=0,t=!1,n=!1,l=!1,i=0;const s=a=>{try{sessionStorage.setItem(I,JSON.stringify({y:a}))}catch{}},f=()=>{if(t){t=!1;return}n=!0,clearTimeout(e),e=setTimeout(()=>s(scrollY),ue)};try{addEventListener("scroll",f,{passive:!0}),addEventListener("pagehide",()=>{clearTimeout(e),s(scrollY)})}catch{}const c=()=>{let a;try{a=sessionStorage.getItem(I)}catch{return null}if(a===null)return null;let _;try{_=JSON.parse(a)}catch{_=null}const m=_?.y;if(!(typeof m=="number"&&Number.isFinite(m)&&m>=0)){try{sessionStorage.removeItem(I)}catch{}return null}return m};let g=!1;const p=a=>{try{const _=scrollY;scrollTo({top:a,left:0,behavior:"instant"}),i=a,l=!0,s(a);const m=scrollY;m!==_&&(t=!0),m!==a&&!g&&(g=!0,addEventListener("load",()=>{try{if(scrollY===m){const y=c();p(y!==null?y:i)}}catch{}},{once:!0}))}catch{}},o=()=>{try{return!!location.hash}catch{return!0}};let u=!1;const d=()=>{try{if(u||innerWidth>fe||innerHeight>de)return;u=!0;const a=Date.now(),_=()=>{try{removeEventListener("resize",_)}catch{}if(Date.now()-a>me||n||o())return;const m=c();p(m!==null?m:i)};addEventListener("resize",_)}catch{}};let h=!1,b=!1;return{restore(){if(h||(h=!0,o()))return;const a=c();a!==null&&(p(a),d())},promoted(){if(b||(b=!0,o()))return;const a=c();a!==null?(p(a),d()):l&&p(i)}}}function he(e,t,n){const l=[...t.values()].filter(i=>i.targets.some(s=>s.startsWith(e+".")));return{wrap(i,s){const f=`${e}.${i}`,c=l.filter(g=>g.targets.includes(f));return c.length===0?(...g)=>{try{return s(...g)}catch(p){return Promise.reject(p)}}:(...g)=>{let p=g;for(const u of c){const d=u.module.parameters;if(d)try{p=d(p)}catch{return Promise.reject({code:"transform_error",id:u.id,scope:e,message:"parameters transform failed"})}}let o;try{o=s(...p)}catch(u){o=Promise.reject(u)}return o.then(u=>{for(let d=c.length-1;d>=0;d--){const h=c[d],b=h.module.returns;if(b)try{u=b(u)}catch{return n({id:h.id,scope:e,leg:"returns"}),u}}return u},u=>{for(let d=c.length-1;d>=0;d--){const h=c[d],b=h.module.throws;if(b)try{u=b(u)}catch{return n({id:h.id,scope:e,leg:"throws"}),Promise.reject(u)}}return Promise.reject(u)})}}}}function ge(e,t,n,l=()=>{}){const i=new Set(e.changes??[]),s=new Map;for(const f of i){const c=t[f];c&&s.set(f,c)}return{contract:e.contract,changes:i,flags:new Set(e.flags??[]),capabilities:e.capabilities??{},capBudgets:e.capBudgets??{},transforms:s,shellOrigin:n.shellOrigin,mount:n.mount,pipe:f=>he(f,s,l)}}(function(){const e=Object.defineProperty,t=globalThis,n=["RTCPeerConnection","webkitRTCPeerConnection","RTCDataChannel","RTCIceCandidate","RTCSessionDescription","RTCRtpSender","RTCRtpReceiver"];let l=0;for(let i=0;i<n.length;i++){const s=n[i];try{e(t,s,{value:void 0,writable:!1,configurable:!1})}catch{try{delete t[s]}catch{}try{e(t,s,{value:void 0,writable:!1,configurable:!0})}catch{}}typeof t[s]=="function"&&l++}if(l&&window!==top)try{parent.postMessage({__frame_rtc_lockdown_failed:l},"*")}catch{}})();const _e=1e4,ye=Object.freeze([...window.__FRAME_PREAMBLE?.origins??["https://claude.ai","https://preview.claude.ai"]]);function G(e){for(const t of ye)if(t.endsWith(":*"))try{const n=new URL(e);if(`${n.protocol}//${n.hostname}:*`===t)return!0}catch{}else if(e===t)return!0;return!1}const R=Object.freeze({...window.__FRAME_PREAMBLE?.capabilities}),U=window.__FRAME_PREAMBLE?.transforms,z=window.__FRAME_PREAMBLE?.comments,$=window.__FRAME_PREAMBLE?.translate,T=/^[\w.-]+\.js$/,be=/^[a-z][a-z0-9_-]{0,63}$/;let V=null,j=null;function q(e,t,n){try{Object.defineProperty(e,t,{value:n,writable:!1,configurable:!1,enumerable:!0})}catch{try{Object.defineProperty(e,t,{value:n,writable:!1,configurable:!0,enumerable:!0})}catch{}}}let B=!1;function X(e){const t=document.documentElement;e==="light"||e==="dark"?(t.dataset.theme=e,t.style.colorScheme=e,B=!0):B&&(delete t.dataset.theme,t.style.colorScheme="",B=!1)}const A=Object.assign(Object.create(null),{mcp:Object.assign(Object.create(null),{watchTool:{handlerArg:3}})}),M=new Map;function Q(e,t){const n=M.get(e);if(!n)return;const l=Object.assign(Object.create(null),t);Object.assign(n.impl,l),n.impl.__settled=()=>Promise.reject({code:"capability_removed",message:`${e}: method not in this runtime`});const i=n.queue;n.queue=[];for(const s of i){const f=l[s.method];if(f)if(A[e]?.[s.method])try{s.resolve(f(...s.args))}catch{k(s,A[e][s.method].handlerArg,{code:"transform_error",message:`${e}.${s.method} rejected its arguments`})}else f(...s.args).then(s.resolve,s.reject);else{const c={code:"capability_removed",message:`${e}.${s.method} is not in this runtime`},g=A[e]?.[s.method];if(g){k(s,g.handlerArg,c);continue}s.reject(c)}}}function ve(e,t){const n=M.get(e);if(!n)return;n.impl.__settled=()=>Promise.reject(t);const l=n.queue;n.queue=[];for(const i of l){const s=A[e]?.[i.method];if(s){k(i,s.handlerArg,t);continue}i.reject(t)}}function N(e,t){const n=oe[e];if(!n){ve(e,t);return}Q(e,Object.fromEntries(Object.entries(n).map(([l,i])=>[l,()=>Promise.resolve(i)])))}function k(e,t,n){if(e.syncState?.dead)return;const l=e.args[t];typeof l=="function"&&queueMicrotask(()=>{if(!e.syncState?.dead)try{l({type:"error",error:n})}catch(i){se(i)}})}const F=Object.getOwnPropertyDescriptor(window,"claude");if(window!==top&&!(F&&F.writable===!1)){ce(),le();let e=null;try{e=pe()}catch{}const t=F?.value??{};q(window,"claude",t);const n=o=>{const u={impl:Object.create(null),queue:[]};M.set(o,u);const d=u.impl,h=new Proxy(d,{get:(b,a)=>{if(typeof a!="string"||a==="then"||a==="toJSON"||a==="valueOf")return;if(a==="toString")return Object.prototype.toString;const _=A[o]?.[a];return _?(...m)=>{if(typeof m[_.handlerArg]!="function")throw new TypeError(`${o}.${a} requires a handler function`);const y=d[a];if(y)return y(...m);if(d.__settled){const v={dead:!1},P={args:[...m],syncState:v};return d.__settled().catch(C=>k(P,_.handlerArg,C)),()=>{v.dead=!0}}let E=null;const S={dead:!1};return u.queue.push({method:a,args:m,resolve:v=>{E=typeof v=="function"?v:null,S.dead&&E?.()},reject:()=>{},syncState:S}),()=>{S.dead=!0,E?.()}}:(...m)=>{const y=d[a]??d.__settled;return y?y(...m):new Promise((E,S)=>{u.queue.push({method:a,args:m,resolve:E,reject:S})})}},set:()=>!1});q(t,o,h)};for(const o of Object.keys(R)){if(t[o]!==void 0){q(t,o,t[o]);continue}n(o)}let l=null,i=null,s=0;const f=o=>{o.source!==parent||!G(o.origin)||ne(o.data)&&(l=o.data.__frame_init,j=o.origin,removeEventListener("message",f),clearTimeout(s),i?.())};addEventListener("message",f),parent.postMessage({__frame_connect:!0},"*");const c=new Promise(o=>{i=o,s=setTimeout(()=>{removeEventListener("message",f),o()},_e)}),g=document.readyState==="loading"?new Promise(o=>document.addEventListener("DOMContentLoaded",()=>o(),{once:!0})):Promise.resolve();g.then(()=>{try{e?.restore()}catch{}});const p=o=>{if(!(o.source!==parent||!G(o.origin))&&W(o.data)){removeEventListener("message",p);try{e?.promoted()}catch{}}};addEventListener("message",p),c.then(async()=>{if(!l||!j){for(const r of M.keys())N(r,{code:"not_granted",message:"frame initialization did not arrive - capability unavailable"});return}X(l.theme);const o=j;let u=!1,d=!1;addEventListener("message",r=>{if(r.source!==parent||r.origin!==o)return;re(r.data)&&X(r.data.__frame_theme.theme);const w=r.data?.__fc_mode;w&&typeof w=="object"&&!u&&z&&T.test(z)&&(u=!0,h(z).then(H=>H.install?.(o,w.on===!0)).catch(()=>{}));const O=r.data?.__ft_cmd;O&&typeof O=="object"&&!d&&$&&T.test($)&&(d=!0,h($).then(H=>H.install?.(o,O)).catch(()=>{}))});const h=r=>ee(()=>import("/_runtime/"+r),void 0),b=Object.keys(l.capabilities??{});for(const r of b)Object.hasOwn(R,r)||be.test(r)&&t[r]===void 0&&(n(r),N(r,{code:"capability_disabled",message:"capability not in this runtime generation"}));const a=b.filter(r=>Object.hasOwn(R,r)).map(r=>[r,R[r]]).filter(r=>typeof r[1]=="string"&&T.test(r[1])),[_,...m]=await Promise.allSettled([U&&T.test(U)?h(U):Promise.resolve({}),...a.map(([,r])=>h(r))]),y=j;V=ge(l,_.status==="fulfilled"&&_.value?.TRANSFORMS||{},{shellOrigin:y,mount:Q},r=>parent.postMessage({__frame_cap_telemetry:r},y));const E=r=>parent.postMessage({__frame_cap_telemetry:{kind:"cap-load-error",cap:r}},y),S=V;m.forEach((r,w)=>{const O=a[w][0];if(r.status!=="fulfilled"){E(O);return}try{r.value?.install?.(S)}catch{E(O)}});for(const[r,w]of M)if(!(w.queue.length===0&&Object.keys(w.impl).length>0)){if(b.includes(r)){N(r,{code:"capability_disabled",message:"capability not available in this session"});continue}N(r,{code:"not_granted",message:"capability not available in this session"})}await g,parent.postMessage({__frame_ready:!0},j);let v=-1,P=0;const C=()=>{P=0;const r=Math.max(document.documentElement.scrollHeight,document.body?document.body.scrollHeight:0);r!==v&&(v=r,parent.postMessage({__frame_size:!0,h:r},y))},L=()=>{P||(P=setTimeout(C,200))},Z=new ResizeObserver(L);Z.observe(document.documentElement),document.body&&Z.observe(document.body),document.addEventListener("load",L,!0),document.fonts?.ready.then(L,()=>{}),addEventListener("beforeprint",()=>{v=-1,C()}),L(),addEventListener("message",r=>{if(!(r.source!==parent||r.origin!==y)&&W(r.data)){try{e?.promoted()}catch{}v=-1,L()}})})}})();</script><!-- /frame-runtime --><meta name="viewport" content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}</style></head><body>
+<title>Heal &amp; Care — Enterprise UI Review</title>
+
+<style>
+  :root {
+    --ink:#111A19; --ink-2:#3B4A48; --ink-3:#6B7B79;
+    --ground:#F4F7F6; --card:#FFFFFF; --line:#DCE5E3; --line-2:#EDF2F1;
+    --teal:#0D9488; --teal-wash:#E3F2F0;
+    --crit:#B3261E; --crit-wash:#FBE9E7;
+    --high:#B26A00; --high-wash:#FBF0DE;
+    --med:#4A5B8C;  --med-wash:#EAEDF6;
+    --good:#2F7D48; --good-wash:#E6F3EA;
+    --shadow:0 1px 2px rgba(17,26,25,.04), 0 8px 24px rgba(17,26,25,.05);
+    --f-display:Georgia,"Iowan Old Style","Times New Roman",serif;
+    --f-ui:"Segoe UI",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+    --f-mono:"Cascadia Code","Cascadia Mono",Consolas,ui-monospace,monospace;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --ink:#E6EDEB; --ink-2:#AFC0BD; --ink-3:#7E9290;
+      --ground:#0C1413; --card:#141F1E; --line:#243634; --line-2:#1B2827;
+      --teal:#37C4B4; --teal-wash:#12312E;
+      --crit:#F2867C; --crit-wash:#331917;
+      --high:#E0A64A; --high-wash:#332614;
+      --med:#9AA9DA;  --med-wash:#1D2233;
+      --good:#69C083; --good-wash:#152C1D;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3); }
+  }
+  :root[data-theme="dark"]{ --ink:#E6EDEB; --ink-2:#AFC0BD; --ink-3:#7E9290;
+    --ground:#0C1413; --card:#141F1E; --line:#243634; --line-2:#1B2827;
+    --teal:#37C4B4; --teal-wash:#12312E; --crit:#F2867C; --crit-wash:#331917;
+    --high:#E0A64A; --high-wash:#332614; --med:#9AA9DA; --med-wash:#1D2233;
+    --good:#69C083; --good-wash:#152C1D;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3); }
+  :root[data-theme="light"]{ --ink:#111A19; --ink-2:#3B4A48; --ink-3:#6B7B79;
+    --ground:#F4F7F6; --card:#FFFFFF; --line:#DCE5E3; --line-2:#EDF2F1;
+    --teal:#0D9488; --teal-wash:#E3F2F0; --crit:#B3261E; --crit-wash:#FBE9E7;
+    --high:#B26A00; --high-wash:#FBF0DE; --med:#4A5B8C; --med-wash:#EAEDF6;
+    --good:#2F7D48; --good-wash:#E6F3EA;
+    --shadow:0 1px 2px rgba(17,26,25,.04), 0 8px 24px rgba(17,26,25,.05); }
+
+  body{ background:var(--ground); color:var(--ink); font-family:var(--f-ui);
+        font-size:16px; line-height:1.62; -webkit-font-smoothing:antialiased; }
+  .wrap{ max-width:1060px; margin:0 auto; padding:0 24px 100px; }
+  .col{ max-width:72ch; }
+  h1,h2,h3{ margin:0; text-wrap:balance; font-family:var(--f-display); font-weight:400; }
+  h1{ font-size:clamp(2.1rem,4.6vw,3.1rem); line-height:1.1; letter-spacing:-.015em; }
+  h2{ font-size:1.6rem; line-height:1.2; }
+  h3{ font-size:1.08rem; font-family:var(--f-ui); font-weight:650; letter-spacing:-.006em; }
+  p{ margin:0; }
+  code,.mono{ font-family:var(--f-mono); font-size:.85em; }
+  a{ color:var(--teal); }
+  a:focus-visible,button:focus-visible{ outline:2px solid var(--teal); outline-offset:3px; }
+  .eyebrow{ font-family:var(--f-ui); font-size:.69rem; font-weight:700; letter-spacing:.14em;
+            text-transform:uppercase; color:var(--ink-3); }
+
+  /* masthead */
+  .mast{ padding:70px 0 36px; border-bottom:1px solid var(--line); }
+  .mast .eyebrow{ display:block; margin-bottom:18px; }
+  .mast h1{ margin-bottom:18px; }
+  .lede{ font-size:1.16rem; color:var(--ink-2); max-width:64ch; }
+  .mast-meta{ display:flex; flex-wrap:wrap; gap:6px 26px; margin-top:26px;
+              font-size:.82rem; color:var(--ink-3); }
+  .mast-meta b{ color:var(--ink-2); font-weight:600; }
+
+  /* verdict */
+  .verdict{ margin:34px 0 10px; padding:26px 30px; background:var(--card);
+            border:1px solid var(--line); border-left:3px solid var(--teal);
+            border-radius:12px; box-shadow:var(--shadow); }
+  .verdict p+p{ margin-top:12px; }
+  .verdict strong{ font-weight:650; }
+
+  /* scorecard */
+  .scores{ display:grid; grid-template-columns:repeat(auto-fit,minmax(168px,1fr));
+           gap:12px; margin:30px 0 8px; }
+  .score{ background:var(--card); border:1px solid var(--line); border-radius:10px;
+          padding:15px 17px; }
+  .score .n{ font-family:var(--f-mono); font-size:1.6rem; font-weight:700;
+             letter-spacing:-.02em; font-variant-numeric:tabular-nums; display:block; }
+  .score .l{ font-size:.79rem; color:var(--ink-3); margin-top:3px; display:block; line-height:1.35; }
+  .score.bad .n{ color:var(--crit); } .score.warn .n{ color:var(--high); }
+  .score.ok .n{ color:var(--good); }
+
+  .band{ padding:54px 0 6px; }
+  .band-head{ margin-bottom:24px; }
+  .band-head .eyebrow{ display:block; margin-bottom:8px; }
+  .band-head p{ color:var(--ink-2); margin-top:10px; max-width:70ch; }
+
+  /* findings */
+  .find{ background:var(--card); border:1px solid var(--line); border-radius:12px;
+         box-shadow:var(--shadow); padding:24px 26px; margin-bottom:16px; }
+  .find-top{ display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-bottom:11px; }
+  .sev{ font-size:.67rem; font-weight:700; letter-spacing:.09em; text-transform:uppercase;
+        padding:3px 9px; border-radius:4px; white-space:nowrap; }
+  .s-crit{ color:var(--crit); background:var(--crit-wash); }
+  .s-high{ color:var(--high); background:var(--high-wash); }
+  .s-med{ color:var(--med); background:var(--med-wash); }
+  .ref{ font-family:var(--f-mono); font-size:.74rem; color:var(--ink-3); font-weight:700; }
+  .find h3{ margin-bottom:10px; }
+  .find > p{ color:var(--ink-2); max-width:72ch; }
+  .ev{ margin:15px 0 0; padding:13px 16px; background:var(--ground);
+       border-radius:9px; border:1px solid var(--line-2); }
+  .ev dt{ font-size:.67rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase;
+          color:var(--ink-3); margin-bottom:5px; }
+  .ev dd{ margin:0 0 12px; font-size:.92rem; color:var(--ink-2); }
+  .ev dd:last-child{ margin-bottom:0; }
+  .ev ul{ margin:0; padding-left:18px; }
+  .ev li{ margin-bottom:3px; }
+  .ev .mono{ color:var(--ink); }
+
+  /* good band */
+  .good-band{ background:var(--good-wash); border:1px solid var(--line);
+              border-radius:12px; padding:24px 28px; }
+  .good-band h3{ color:var(--good); margin-bottom:12px; }
+  .good-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:10px 26px; }
+  .good-grid div{ font-size:.93rem; color:var(--ink-2); display:grid;
+                  grid-template-columns:auto 1fr; gap:8px; align-items:start; }
+  .good-grid b{ color:var(--good); font-weight:700; }
+
+  /* roadmap */
+  .road{ display:grid; gap:12px; }
+  .step{ display:grid; grid-template-columns:auto 1fr; gap:16px; align-items:start;
+         background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 20px; }
+  .step .no{ font-family:var(--f-mono); font-size:.78rem; font-weight:700; color:var(--teal);
+             padding-top:2px; }
+  .step b{ font-weight:650; display:block; margin-bottom:3px; }
+  .step span{ font-size:.91rem; color:var(--ink-2); }
+
+  table{ width:100%; border-collapse:collapse; font-size:.9rem; }
+  th,td{ padding:9px 13px; text-align:left; vertical-align:top; }
+  thead th{ font-size:.67rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase;
+            color:var(--ink-3); border-bottom:1px solid var(--line); white-space:nowrap; }
+  tbody tr+tr td{ border-top:1px solid var(--line-2); }
+  td.num{ font-variant-numeric:tabular-nums; text-align:right; white-space:nowrap; font-family:var(--f-mono); }
+  .scroll{ overflow-x:auto; background:var(--card); border:1px solid var(--line);
+           border-radius:12px; box-shadow:var(--shadow); padding:6px 10px; margin-top:8px; }
+
+  .foot{ margin-top:56px; padding-top:22px; border-top:1px solid var(--line);
+         font-size:.83rem; color:var(--ink-3); max-width:72ch; }
+  @media (max-width:640px){ .find,.verdict,.good-band{ padding:20px 18px; } }
+  @media (prefers-reduced-motion:reduce){ *{ animation:none!important; transition:none!important; } }
+</style>
+
+<div class="wrap">
+
+  <header class="mast">
+    <span class="eyebrow">Heal &amp; Care · Interface Review</span>
+    <h1>Solid bones. Not yet an enterprise product.</h1>
+    <p class="lede">
+      A measured review of the clinic UI against what enterprise SaaS buyers — and
+      healthcare procurement — actually check for.
+    </p>
+    <div class="mast-meta">
+      <span><b>15</b> screens audited</span>
+      <span><b>883</b> interactive controls measured</span>
+      <span>Chromium at <b>1440 / 1280 / 1024 / 768 / 390</b></span>
+      <span>27 Jul 2026</span>
+    </div>
+  </header>
+
+  <section class="verdict col">
+    <p>
+      The foundation is genuinely better than most products at this stage. There is a real
+      token system, a consistent application shell, sensible information architecture,
+      working empty states, and — unusually — <strong>every interactive control has an
+      accessible name and a visible focus ring</strong>. That is a level of care most teams
+      never reach.
+    </p>
+    <p>
+      What holds it back is that it currently behaves like a well-built <strong>internal
+      tool</strong> rather than a product a hospital group would licence. Three things separate
+      those: the design system is <strong>defined but not enforced</strong>, the data grids lack
+      the affordances enterprise users treat as table stakes, and there is no identity,
+      tenancy or accessibility story — each of which is a procurement blocker rather than a
+      polish item.
+    </p>
+    <p>
+      Nothing below requires a redesign. It is mostly consolidation of what already exists.
+    </p>
+  </section>
+
+  <div class="scores">
+    <div class="score ok"><span class="n">0</span><span class="l">controls missing an accessible name — genuinely good</span></div>
+    <div class="score bad"><span class="n">2.32:1</span><span class="l">contrast of the muted-text token, where <span class="mono">4.5:1</span> is required</span></div>
+    <div class="score bad"><span class="n">26/29</span><span class="l">form fields with no programmatic label</span></div>
+    <div class="score bad"><span class="n">0/6</span><span class="l">tables offering sorting</span></div>
+    <div class="score warn"><span class="n">2/15</span><span class="l">screens with any pagination</span></div>
+    <div class="score warn"><span class="n">238</span><span class="l">touch targets under 32&nbsp;px</span></div>
+    <div class="score warn"><span class="n">1,157</span><span class="l">hard-coded <span class="mono">px</span> values bypassing the token system</span></div>
+    <div class="score warn"><span class="n">23</span><span class="l">different button class names, in 3 conventions</span></div>
+  </div>
+
+  <!-- ================= CRITICAL ================= -->
+  <section class="band">
+    <div class="band-head col">
+      <span class="eyebrow">Blocks an enterprise sale</span>
+      <h2>Three things a buyer will fail you on</h2>
+      <p>These are not aesthetic. Each one is routinely checked in healthcare procurement or
+         security review, and each currently has a clear answer of "no".</p>
+    </div>
+
+    <article class="find">
+      <div class="find-top"><span class="sev s-crit">Critical</span><span class="ref">UX-1</span></div>
+      <h3>The data grids are lists, not enterprise grids</h3>
+      <p>
+        Every table in the product renders as a plain list. For a clinic with a few dozen
+        patients that is invisible; at real tenant scale it is the first thing that breaks,
+        and it is the first thing a buyer clicks on in a demo.
+      </p>
+      <dl class="ev">
+        <dt>Measured</dt>
+        <dd>
+          <ul>
+            <li><span class="mono">0 of 6</span> tables offer sorting — headers are static text</li>
+            <li><span class="mono">2 of 15</span> screens have pagination; the rest render every row</li>
+            <li>No row selection, bulk actions, column chooser, density control, saved views or export anywhere</li>
+            <li>On the patient list the <b>Status column is already clipped at 1440&nbsp;px</b>, and the page scrolls sideways at 768&nbsp;px and below</li>
+            <li>The counters fetch <b>whole tables</b> and filter in the browser — the Billing Counter issues 8 API calls per load, pulling all patients, bills, prescriptions and inventory</li>
+          </ul>
+        </dd>
+        <dt>Why it matters</dt>
+        <dd>A 10,000-patient tenant makes this unusable, and no amount of styling hides it. "Can I sort by last visit and export this?" is asked in every demo.</dd>
+        <dt>What to do</dt>
+        <dd>Build <b>one</b> table component — server-side paging, sortable headers, sticky first column and header, selection with a bulk action bar, a column chooser, and comfortable/compact density. Adopt it everywhere. This needs the API to accept paging and sorting, so it is a two-layer change; start with the patient list as the reference implementation.</dd>
+      </dl>
+    </article>
+
+    <article class="find">
+      <div class="find-top"><span class="sev s-crit">Critical</span><span class="ref">UX-2</span></div>
+      <h3>Accessibility is well short of WCAG 2.1 AA</h3>
+      <p>
+        For a clinical product this is a legal and procurement gate, not a nice-to-have.
+        The encouraging part: the hard problems are already solved — it is the mechanical
+        ones that fail.
+      </p>
+      <dl class="ev">
+        <dt>Measured</dt>
+        <dd>
+          <ul>
+            <li><b>Contrast.</b> <span class="mono">--color-text-muted: #94a3b8</span> on the page background <span class="mono">#f0f4f8</span> gives <b>2.32:1</b> where <b>4.5:1</b> is required. It is used in <b>30 stylesheets</b> — every page subtitle, record count, tab label and secondary line in the product fails. <span class="mono">--color-text-secondary: #64748b</span> is marginal too at <b>4.31:1</b> on the same ground (it passes only on white cards, at 4.76).</li>
+            <li><b>Labels.</b> <span class="mono">26 of 29</span> form fields have no <span class="mono">&lt;label&gt;</span>, <span class="mono">aria-label</span> or <span class="mono">aria-labelledby</span>; 8 rely on a placeholder alone, which disappears on focus and is not announced reliably.</li>
+            <li><b>Required fields.</b> <span class="mono">0</span> fields are marked <span class="mono">required</span> or <span class="mono">aria-required</span> — the red asterisks are decoration only, invisible to a screen reader.</li>
+            <li><b>Tables.</b> 6 of 6 have no <span class="mono">scope</span> on header cells, so cells are not associated with their column.</li>
+            <li><b>Structure.</b> Patient list, Reports and Settings render no <span class="mono">&lt;h1&gt;</span>.</li>
+            <li><b>Targets.</b> 238 controls are under 32&nbsp;px — 170 on the patient list alone, where row actions are ~24&nbsp;px icons.</li>
+          </ul>
+        </dd>
+        <dt>Why it matters</dt>
+        <dd>Public-sector and hospital tenders in most markets require a VPAT or an accessibility statement. Today you could not honestly sign one.</dd>
+        <dt>What to do</dt>
+        <dd>Darken the muted token to <span class="mono">#5A6B7A</span> — <b>4.98:1</b> on the page background and 5.50 on cards — and nudge secondary to match. Two variables, and most of the contrast debt clears. Then: labels on every input, real <span class="mono">required</span> attributes driving the asterisk, <span class="mono">scope="col"</span> in the shared table, an <span class="mono">&lt;h1&gt;</span> per screen, and a 32&nbsp;px minimum hit area on icon buttons. Add <span class="mono">axe-core</span> to CI so it cannot regress.</dd>
+      </dl>
+    </article>
+
+    <article class="find">
+      <div class="find-top"><span class="sev s-crit">Critical</span><span class="ref">UX-3</span></div>
+      <h3>There is no identity, tenancy or permission model in the interface</h3>
+      <p>
+        The shell displays "Admin · Doctor", but nothing behind it is real: every screen is
+        reachable by anyone, and the doctor is chosen from a dropdown rather than being who
+        is signed in.
+      </p>
+      <dl class="ev">
+        <dt>Measured</dt>
+        <dd>All 15 screens load without authentication. The doctor worklist selects its
+            clinician from a <span class="mono">&lt;select&gt;</span>. Sign-out, Settings and Reports
+            are in the sidebar but render an empty shell — no route is registered for them.</dd>
+        <dt>Why it matters</dt>
+        <dd>For SaaS this is the product, not a feature: who the tenant is, who the user is,
+            what they may see, and what was done in their name. A clinic cannot let a
+            receptionist open clinical notes or a billing screen because the navigation offers it.</dd>
+        <dt>What to do</dt>
+        <dd>Sign-in, then a tenant/clinic switcher in the header, role-driven navigation so
+            each role sees only its own workspace, an idle-timeout, and an audit trail
+            attributing every action to a real user. Remove or build the three dead nav items —
+            an empty Settings page reads as unfinished in the first thirty seconds of a demo.</dd>
+      </dl>
+    </article>
+  </section>
+
+  <!-- ================= HIGH ================= -->
+  <section class="band">
+    <div class="band-head col">
+      <span class="eyebrow">Reads as unfinished</span>
+      <h2>Where it feels like a tool rather than a product</h2>
+    </div>
+
+    <article class="find">
+      <div class="find-top"><span class="sev s-high">High</span><span class="ref">UX-4</span></div>
+      <h3>The design system is defined but not enforced</h3>
+      <p>The tokens exist and are good. Almost nothing is obliged to use them, so the UI has
+         drifted screen by screen.</p>
+      <dl class="ev">
+        <dt>Measured</dt>
+        <dd>
+          <ul>
+            <li><b>234</b> design tokens defined — but <b>327 hard-coded hex colours</b> and <b>1,157 hard-coded px</b> values in component styles</li>
+            <li><b>23 button class names</b> across three conventions that mean the same thing:
+                <span class="mono">btn-primary</span> and <span class="mono">btn--primary</span>;
+                <span class="mono">btn-sm</span>, <span class="mono">btn--sm</span> and <span class="mono">btn--small</span></li>
+            <li>37 component stylesheets, largely re-implementing the same card, modal, table and badge</li>
+          </ul>
+        </dd>
+        <dt>Why it matters</dt>
+        <dd>Every new screen costs more than the last, and the product looks subtly different
+            depending on which screen you are on — the clearest visual tell of an internal tool.</dd>
+        <dt>What to do</dt>
+        <dd>Extract <span class="mono">Button</span>, <span class="mono">Input</span>,
+            <span class="mono">Select</span>, <span class="mono">Table</span>,
+            <span class="mono">Modal</span>, <span class="mono">Badge</span>,
+            <span class="mono">EmptyState</span> as shared components with one API each; delete
+            the alias classes; add a stylelint rule banning raw hex and raw px so drift cannot
+            return. This is mostly deletion, not new code.</dd>
+      </dl>
+    </article>
+
+    <article class="find">
+      <div class="find-top"><span class="sev s-high">High</span><span class="ref">UX-5</span></div>
+      <h3>The dashboard is a landing page, not an operations console</h3>
+      <p>It greets the user and shows four lifetime totals. It does not tell anyone what to do next.</p>
+      <dl class="ev">
+        <dt>Observed</dt>
+        <dd>"Total Patients 34", "Total Encounters 23" — counts with no period, no trend, no
+            comparison and no drill-through. Roughly half the viewport is empty below the fold,
+            and every role sees the identical page.</dd>
+        <dt>Why it matters</dt>
+        <dd>The home screen is where a buyer decides whether the product understands their job.
+            Lifetime totals are vanity; a clinic wants today's queue and today's money.</dd>
+        <dt>What to do</dt>
+        <dd>Make it role-aware and time-bounded. Reception: arrivals, waiting, unbilled visits.
+            Doctor: my list, in progress, follow-ups due. Pharmacist: dispense backlog, low
+            stock, expiring soon. Owner: revenue today vs last week, slot utilisation, outstanding
+            balances. Every figure should click through to the filtered list behind it.</dd>
+      </dl>
+    </article>
+
+    <article class="find">
+      <div class="find-top"><span class="sev s-high">High</span><span class="ref">UX-6</span></div>
+      <h3>Navigation will not survive the next twenty screens</h3>
+      <dl class="ev">
+        <dt>Observed</dt>
+        <dd>20+ flat items in 4 groups, already taller than the viewport. No nav search, no
+            collapsible groups, no pinning, no breadcrumbs, and no command palette. Nothing
+            indicates the list continues below the fold.</dd>
+        <dt>What to do</dt>
+        <dd>Collapsible groups that remember their state, a nav filter, pinned favourites, and a
+            <span class="mono">⌘K</span> command palette for "go to patient / book appointment /
+            find bill". A palette is now an expected affordance in this category and is the
+            cheapest way to make a dense product feel fast.</dd>
+      </dl>
+    </article>
+
+    <article class="find">
+      <div class="find-top"><span class="sev s-high">High</span><span class="ref">UX-7</span></div>
+      <h3>Loading is always a spinner; dark mode ignores the system</h3>
+      <dl class="ev">
+        <dt>Measured</dt>
+        <dd><span class="mono">0</span> skeleton loaders across all 15 screens. With
+            <span class="mono">prefers-color-scheme: dark</span> the app still renders
+            <span class="mono">data-theme="light"</span> on a <span class="mono">#f0f4f8</span>
+            background, despite a complete dark palette already existing in the tokens.</dd>
+        <dt>What to do</dt>
+        <dd>Skeletons shaped like the content they replace — perceived speed improves without
+            touching a single query. And honour the OS preference on first load, with the manual
+            toggle as an override; the dark theme is already built, it is simply never chosen for
+            the user.</dd>
+      </dl>
+    </article>
+  </section>
+
+  <!-- ================= MEDIUM ================= -->
+  <section class="band">
+    <div class="band-head col">
+      <span class="eyebrow">Polish</span>
+      <h2>Smaller things, still visible in a demo</h2>
+    </div>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Area</th><th>Observation</th><th>Suggested move</th></tr></thead>
+        <tbody>
+          <tr><td>Table density</td><td>Rows are ~57&nbsp;px; roughly 12 records fill the screen</td><td>Compact mode at ~40&nbsp;px, remembered per user</td></tr>
+          <tr><td>Responsive</td><td>Sidebar collapses correctly on mobile, but 4 screens still scroll sideways at 390&nbsp;px and the patient list does so at 768&nbsp;px</td><td>Card layout for tables below <span class="mono">md</span>, rather than a shrunken grid</td></tr>
+          <tr><td>Duplicate records</td><td>The patient list shows the same person three times, and one registration number is literally <span class="mono">12345</span></td><td>Warn on likely duplicates at registration (phone or name + date of birth) before saving</td></tr>
+          <tr><td>Filtering</td><td>Most lists offer a single free-text box; no status, date-range or owner filters, and no saved views</td><td>A shared filter bar with chips showing what is applied, and a clear-all</td></tr>
+          <tr><td>Onboarding</td><td>No first-run, no empty-tenant guidance, no in-product help</td><td>A short setup checklist for a new clinic: doctors, schedule, medicines, first patient</td></tr>
+          <tr><td>Numbers</td><td>Money and counts use proportional figures, so columns do not align</td><td><span class="mono">font-variant-numeric: tabular-nums</span> on every numeric column</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ================= GOOD ================= -->
+  <section class="band">
+    <div class="band-head col">
+      <span class="eyebrow">Do not lose this</span>
+      <h2>What is already right</h2>
+      <p>Several of these are things mature products get wrong, and they are worth protecting
+         as the product grows.</p>
+    </div>
+    <div class="good-band">
+      <h3>Strengths worth keeping</h3>
+      <div class="good-grid">
+        <div><b>✓</b><span>Every one of 883 controls has an accessible name — no icon-only mystery buttons</span></div>
+        <div><b>✓</b><span>A visible focus ring on every screen, so keyboard use is possible</span></div>
+        <div><b>✓</b><span>Landmark regions present, so screen readers can navigate structurally</span></div>
+        <div><b>✓</b><span>A real token system with a complete dark palette already authored</span></div>
+        <div><b>✓</b><span>Consistent shell and a sensible grouping of Clinical / Finance / Pharmacy</span></div>
+        <div><b>✓</b><span>Empty states that explain and offer the next action, not blank panels</span></div>
+        <div><b>✓</b><span>Sidebar collapses to a hamburger on mobile rather than breaking</span></div>
+        <div><b>✓</b><span>Genuinely fast — every screen settles in about a second, all API calls under 500&nbsp;ms</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ROADMAP ================= -->
+  <section class="band">
+    <div class="band-head col">
+      <span class="eyebrow">Sequence</span>
+      <h2>The order I would do it in</h2>
+      <p>Ordered by what unlocks the most, not by effort. The first two are days, not weeks,
+         and together they change how the product reads.</p>
+    </div>
+    <div class="road">
+      <div class="step"><span class="no">01</span><div><b>Fix the muted-text token</b><span>One variable, and the contrast failure clears across 30 stylesheets. The cheapest credibility win available.</span></div></div>
+      <div class="step"><span class="no">02</span><div><b>Labels, required attributes, table scope, one &lt;h1&gt; per screen</b><span>Mechanical, low-risk, and turns the accessibility answer from "no" into "largely yes". Add axe-core to CI in the same pass.</span></div></div>
+      <div class="step"><span class="no">03</span><div><b>Extract the shared component set and ban raw hex/px</b><span>Do this before building more screens, or the drift compounds. Mostly deletion.</span></div></div>
+      <div class="step"><span class="no">04</span><div><b>Build the one enterprise table, prove it on the patient list</b><span>Server paging and sorting, sticky header, selection, column chooser, density. Needs the API to accept paging — plan them together.</span></div></div>
+      <div class="step"><span class="no">05</span><div><b>Sign-in, tenant switcher and role-driven navigation</b><span>The gate on every enterprise conversation, and it reshapes the dashboard, so do it before rebuilding that.</span></div></div>
+      <div class="step"><span class="no">06</span><div><b>Role-aware operational dashboards</b><span>Once roles exist, give each one a home screen that answers "what do I do next?".</span></div></div>
+      <div class="step"><span class="no">07</span><div><b>Command palette, saved views, skeletons, OS dark mode</b><span>The layer that makes a dense product feel considered rather than merely complete.</span></div></div>
+    </div>
+  </section>
+
+  <p class="foot">
+    Findings measured against the running application on 27 Jul 2026 — 15 screens in Chromium at
+    five viewport widths, with contrast computed from composited colours rather than declared
+    values, and code counts taken from the Angular source. Where a check could not be resolved
+    reliably — text over gradient backgrounds, for instance — it was excluded rather than
+    reported, so the numbers here understate rather than overstate the debt.
+  </p>
+</div>
+
+</body></html>
